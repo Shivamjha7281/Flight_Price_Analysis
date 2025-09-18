@@ -1,0 +1,1001 @@
+Airline,Date_of_Journey,Source,Destination,Route,Dep_Time,Arrival_Time,Duration,Total_Stops,Additional_Info,Price
+SpiceJet,23/11/2024,Chennai,Jaipur,Delhi → Jaipur,15:14,16:13,1h 59m,1 stop,Red-eye flight,11255
+Air India,05/04/2024,Kolkata,Pune,Mumbai → Goa,19:29,02:08,7h 39m,3 stops,No info,12412
+SpiceJet,03/12/2024,Kolkata,Goa,Kolkata → Cochin,14:39,02:55,12h 16m,3 stops,Business class,6782
+GoAir,23/01/2024,Delhi,Pune,Mumbai → Cochin,19:14,22:47,3h 33m,1 stop,Business class,9705
+Air India,14/01/2024,Mumbai,Jaipur,Mumbai → Goa,08:29,10:51,2h 22m,2 stops,Business class,6728
+Vistara,02/02/2024,Mumbai,Hyderabad,Delhi → Cochin,13:55,17:04,4h 9m,2 stops,Change airports,7556
+Air India,12/03/2024,Kolkata,Pune,Bangalore → Jaipur,12:43,18:05,6h 22m,non-stop,No info,5683
+SpiceJet,17/02/2024,Bangalore,Jaipur,Kolkata → Jaipur,21:36,06:01,9h 25m,3 stops,Business class,14742
+GoAir,14/10/2024,Delhi,Pune,Delhi → Jaipur,11:24,15:16,4h 52m,1 stop,Business class,11645
+Vistara,03/10/2024,Bangalore,Hyderabad,Mumbai → Hyderabad,19:10,21:36,2h 26m,2 stops,Business class,11122
+Vistara,28/03/2024,Delhi,Cochin,Delhi → Cochin,14:36,16:28,2h 52m,3 stops,Change airports,11025
+IndiGo,09/02/2024,Bangalore,Pune,Delhi → Hyderabad,07:28,18:10,11h 42m,1 stop,In-flight meal included,2074
+GoAir,07/03/2024,Bangalore,Cochin,Delhi → Hyderabad,00:08,02:09,2h 1m,non-stop,Change airports,5906
+SpiceJet,25/02/2024,Delhi,Goa,Mumbai → Goa,18:07,21:38,3h 31m,non-stop,Red-eye flight,6358
+SpiceJet,16/12/2024,Bangalore,Pune,Kolkata → Cochin,09:44,15:29,6h 45m,2 stops,Red-eye flight,12248
+IndiGo,14/03/2024,Mumbai,Goa,Delhi → Goa,12:12,23:43,11h 31m,non-stop,Business class,14581
+SpiceJet,08/04/2024,Kolkata,Jaipur,Bangalore → Cochin,14:19,19:24,5h 5m,1 stop,No info,6597
+Air India,06/10/2024,Bangalore,Goa,Delhi → Goa,15:36,00:22,9h 46m,3 stops,No info,5105
+Vistara,21/02/2024,Delhi,Hyderabad,Mumbai → Goa,07:36,17:57,10h 21m,1 stop,In-flight meal included,5993
+SpiceJet,10/04/2024,Chennai,Cochin,Chennai → Goa,06:27,09:24,3h 57m,3 stops,In-flight meal included,9631
+GoAir,11/07/2024,Delhi,Pune,Bangalore → Hyderabad,02:15,07:22,5h 7m,3 stops,Business class,10561
+Vistara,03/11/2024,Delhi,Jaipur,Chennai → Hyderabad,18:54,23:10,5h 16m,non-stop,Business class,6064
+SpiceJet,14/05/2024,Chennai,Hyderabad,Mumbai → Pune,11:13,16:24,5h 11m,2 stops,Business class,5801
+IndiGo,24/03/2024,Bangalore,Pune,Kolkata → Hyderabad,05:12,09:44,4h 32m,non-stop,No info,10702
+GoAir,02/12/2024,Chennai,Pune,Chennai → Pune,04:56,14:13,10h 17m,2 stops,No info,11482
+Air India,11/04/2024,Bangalore,Jaipur,Mumbai → Hyderabad,22:17,23:09,1h 52m,1 stop,No info,11823
+Vistara,14/02/2024,Mumbai,Hyderabad,Delhi → Cochin,14:01,18:32,4h 31m,3 stops,In-flight meal included,8638
+Vistara,14/07/2024,Mumbai,Pune,Mumbai → Cochin,17:58,19:02,2h 4m,1 stop,Red-eye flight,13760
+SpiceJet,22/06/2024,Delhi,Jaipur,Bangalore → Hyderabad,06:46,18:11,12h 25m,3 stops,Red-eye flight,9481
+IndiGo,25/08/2024,Kolkata,Cochin,Delhi → Goa,19:15,20:24,1h 9m,non-stop,Business class,9273
+Vistara,19/04/2024,Chennai,Jaipur,Kolkata → Pune,18:43,05:14,11h 31m,non-stop,Business class,14852
+Air India,16/08/2024,Bangalore,Pune,Bangalore → Jaipur,20:45,04:38,8h 53m,3 stops,In-flight meal included,8065
+IndiGo,18/11/2024,Bangalore,Cochin,Delhi → Pune,11:25,20:41,9h 16m,1 stop,Change airports,9592
+Vistara,27/08/2024,Chennai,Hyderabad,Chennai → Pune,16:43,21:04,5h 21m,non-stop,In-flight meal included,3679
+Vistara,28/11/2024,Mumbai,Jaipur,Kolkata → Pune,18:50,00:31,6h 41m,non-stop,Red-eye flight,4772
+Vistara,23/09/2024,Mumbai,Hyderabad,Kolkata → Pune,19:37,03:59,8h 22m,non-stop,No info,6691
+Vistara,18/11/2024,Mumbai,Pune,Bangalore → Goa,14:17,15:56,1h 39m,2 stops,No info,13191
+GoAir,12/09/2024,Kolkata,Jaipur,Mumbai → Cochin,14:52,22:53,8h 1m,non-stop,In-flight meal included,10507
+IndiGo,08/04/2024,Bangalore,Jaipur,Delhi → Jaipur,14:00,17:13,3h 13m,2 stops,No info,7351
+Vistara,08/07/2024,Kolkata,Jaipur,Kolkata → Hyderabad,16:23,04:12,12h 49m,2 stops,Change airports,11754
+IndiGo,11/11/2024,Kolkata,Goa,Kolkata → Jaipur,19:58,23:54,4h 56m,2 stops,Business class,13459
+Air India,21/06/2024,Mumbai,Pune,Bangalore → Pune,11:34,12:18,1h 44m,2 stops,No info,4191
+Vistara,16/03/2024,Kolkata,Hyderabad,Kolkata → Hyderabad,14:43,23:05,9h 22m,1 stop,In-flight meal included,5545
+Vistara,28/06/2024,Bangalore,Hyderabad,Mumbai → Jaipur,21:17,00:58,3h 41m,non-stop,Red-eye flight,6070
+Air India,23/07/2024,Bangalore,Pune,Chennai → Hyderabad,23:52,08:20,9h 28m,2 stops,No info,3559
+Vistara,03/01/2024,Delhi,Goa,Chennai → Pune,03:06,10:08,7h 2m,2 stops,Business class,7604
+GoAir,03/01/2024,Bangalore,Cochin,Mumbai → Jaipur,16:57,20:04,4h 7m,3 stops,In-flight meal included,14007
+SpiceJet,03/03/2024,Bangalore,Hyderabad,Mumbai → Pune,12:41,15:59,3h 18m,3 stops,No info,3714
+SpiceJet,08/11/2024,Mumbai,Cochin,Delhi → Cochin,05:53,17:47,12h 54m,3 stops,Red-eye flight,14276
+Air India,12/02/2024,Kolkata,Jaipur,Mumbai → Cochin,10:11,22:47,12h 36m,1 stop,Change airports,4690
+IndiGo,27/01/2024,Chennai,Jaipur,Bangalore → Goa,03:17,10:14,7h 57m,3 stops,Red-eye flight,9085
+SpiceJet,27/03/2024,Bangalore,Cochin,Delhi → Hyderabad,10:09,18:54,8h 45m,3 stops,In-flight meal included,6072
+GoAir,28/09/2024,Mumbai,Hyderabad,Delhi → Hyderabad,21:10,04:17,7h 7m,1 stop,No info,11555
+GoAir,11/11/2024,Mumbai,Hyderabad,Chennai → Hyderabad,02:47,07:51,5h 4m,1 stop,In-flight meal included,5952
+GoAir,09/08/2024,Chennai,Jaipur,Chennai → Cochin,16:04,23:35,7h 31m,3 stops,No info,14994
+SpiceJet,24/08/2024,Bangalore,Goa,Delhi → Cochin,03:39,14:31,11h 52m,3 stops,Change airports,10946
+IndiGo,03/06/2024,Delhi,Cochin,Bangalore → Goa,05:41,15:38,10h 57m,3 stops,Red-eye flight,9756
+GoAir,22/03/2024,Delhi,Jaipur,Bangalore → Goa,11:16,13:18,2h 2m,non-stop,Red-eye flight,2622
+GoAir,16/05/2024,Bangalore,Pune,Bangalore → Hyderabad,09:39,17:37,8h 58m,1 stop,In-flight meal included,4643
+SpiceJet,20/11/2024,Mumbai,Hyderabad,Mumbai → Pune,14:35,16:49,2h 14m,2 stops,Red-eye flight,6257
+SpiceJet,06/09/2024,Delhi,Hyderabad,Chennai → Goa,02:19,06:05,4h 46m,2 stops,Red-eye flight,4553
+GoAir,01/09/2024,Mumbai,Goa,Mumbai → Cochin,19:45,01:12,6h 27m,2 stops,Business class,14483
+Air India,11/05/2024,Bangalore,Jaipur,Kolkata → Pune,13:38,23:30,10h 52m,non-stop,Business class,6111
+Vistara,11/12/2024,Chennai,Goa,Bangalore → Goa,08:29,16:21,8h 52m,2 stops,Business class,2084
+SpiceJet,13/12/2024,Delhi,Hyderabad,Chennai → Goa,19:55,01:56,6h 1m,3 stops,Business class,5384
+IndiGo,04/08/2024,Bangalore,Jaipur,Delhi → Pune,19:02,21:16,2h 14m,non-stop,No info,5650
+GoAir,18/07/2024,Mumbai,Pune,Mumbai → Pune,07:04,14:36,7h 32m,2 stops,In-flight meal included,13427
+Air India,08/08/2024,Bangalore,Cochin,Bangalore → Pune,01:34,06:18,5h 44m,1 stop,No info,5314
+GoAir,11/03/2024,Mumbai,Jaipur,Kolkata → Hyderabad,11:20,14:56,3h 36m,2 stops,Change airports,14376
+Vistara,26/11/2024,Kolkata,Jaipur,Bangalore → Pune,05:12,16:53,11h 41m,3 stops,Red-eye flight,5111
+Air India,14/01/2024,Delhi,Goa,Mumbai → Hyderabad,14:35,00:56,10h 21m,non-stop,Business class,7694
+GoAir,14/04/2024,Mumbai,Cochin,Mumbai → Pune,23:12,08:48,9h 36m,non-stop,Business class,9769
+SpiceJet,23/01/2024,Kolkata,Jaipur,Chennai → Hyderabad,15:43,01:23,10h 40m,1 stop,Change airports,5606
+IndiGo,04/01/2024,Mumbai,Pune,Kolkata → Goa,17:26,22:32,5h 6m,2 stops,Change airports,14576
+IndiGo,21/09/2024,Mumbai,Goa,Chennai → Goa,12:57,13:27,1h 30m,3 stops,Red-eye flight,10607
+Air India,09/06/2024,Kolkata,Jaipur,Mumbai → Jaipur,14:44,22:11,8h 27m,1 stop,Business class,5070
+Vistara,10/04/2024,Bangalore,Jaipur,Chennai → Pune,00:15,12:25,12h 10m,2 stops,In-flight meal included,7414
+SpiceJet,24/03/2024,Bangalore,Goa,Kolkata → Pune,22:24,03:07,5h 43m,3 stops,Red-eye flight,2098
+Vistara,13/02/2024,Mumbai,Hyderabad,Kolkata → Cochin,08:49,09:45,1h 56m,2 stops,Change airports,9931
+IndiGo,25/12/2024,Mumbai,Pune,Kolkata → Cochin,12:40,18:18,6h 38m,non-stop,Business class,7560
+Air India,15/06/2024,Kolkata,Jaipur,Kolkata → Cochin,15:48,17:24,2h 36m,3 stops,Change airports,2092
+GoAir,28/04/2024,Kolkata,Goa,Bangalore → Pune,19:04,03:11,8h 7m,non-stop,In-flight meal included,11433
+SpiceJet,21/12/2024,Kolkata,Jaipur,Kolkata → Cochin,12:26,17:54,5h 28m,non-stop,No info,9315
+GoAir,03/06/2024,Delhi,Pune,Kolkata → Hyderabad,05:14,13:07,8h 53m,1 stop,Business class,12227
+IndiGo,25/03/2024,Kolkata,Goa,Delhi → Goa,01:12,06:19,5h 7m,non-stop,Change airports,4178
+Air India,03/01/2024,Mumbai,Pune,Bangalore → Pune,11:19,19:09,8h 50m,1 stop,Red-eye flight,14437
+Vistara,15/05/2024,Delhi,Pune,Chennai → Pune,14:43,21:50,7h 7m,non-stop,Change airports,2573
+SpiceJet,04/12/2024,Kolkata,Cochin,Kolkata → Pune,15:40,20:39,5h 59m,2 stops,No info,9892
+SpiceJet,06/09/2024,Kolkata,Hyderabad,Bangalore → Hyderabad,12:25,18:55,6h 30m,3 stops,In-flight meal included,9384
+Air India,13/02/2024,Delhi,Pune,Chennai → Jaipur,16:34,17:21,1h 47m,1 stop,Red-eye flight,13101
+GoAir,05/07/2024,Bangalore,Goa,Kolkata → Jaipur,03:34,04:10,1h 36m,2 stops,In-flight meal included,9458
+Air India,12/02/2024,Mumbai,Hyderabad,Mumbai → Pune,05:23,16:30,11h 7m,non-stop,No info,8000
+SpiceJet,05/10/2024,Delhi,Pune,Delhi → Goa,12:46,20:33,8h 47m,3 stops,No info,10734
+IndiGo,24/07/2024,Chennai,Jaipur,Chennai → Cochin,22:59,07:01,9h 2m,3 stops,Red-eye flight,2321
+GoAir,20/02/2024,Kolkata,Pune,Mumbai → Pune,03:19,13:23,10h 4m,3 stops,Red-eye flight,2934
+GoAir,28/01/2024,Kolkata,Cochin,Mumbai → Pune,22:44,06:39,8h 55m,2 stops,Red-eye flight,9327
+SpiceJet,21/03/2024,Bangalore,Hyderabad,Delhi → Jaipur,14:22,22:25,8h 3m,non-stop,No info,4580
+SpiceJet,27/07/2024,Chennai,Cochin,Chennai → Jaipur,07:33,16:16,9h 43m,3 stops,Red-eye flight,2554
+GoAir,18/03/2024,Delhi,Goa,Delhi → Goa,07:15,14:06,7h 51m,1 stop,No info,3820
+GoAir,22/03/2024,Delhi,Hyderabad,Delhi → Cochin,13:45,15:35,2h 50m,2 stops,In-flight meal included,5040
+Air India,28/01/2024,Mumbai,Hyderabad,Bangalore → Jaipur,12:52,20:43,8h 51m,2 stops,In-flight meal included,9634
+GoAir,03/02/2024,Chennai,Hyderabad,Chennai → Hyderabad,13:12,00:13,11h 1m,1 stop,Red-eye flight,11443
+SpiceJet,01/11/2024,Chennai,Cochin,Delhi → Cochin,16:44,01:16,9h 32m,3 stops,Red-eye flight,2025
+Vistara,10/09/2024,Mumbai,Cochin,Delhi → Pune,07:03,11:53,4h 50m,1 stop,No info,2836
+Vistara,26/08/2024,Bangalore,Cochin,Mumbai → Jaipur,12:29,23:44,11h 15m,non-stop,In-flight meal included,10038
+Vistara,08/06/2024,Kolkata,Pune,Chennai → Hyderabad,14:51,19:49,5h 58m,2 stops,Change airports,5836
+Air India,12/06/2024,Mumbai,Hyderabad,Mumbai → Goa,11:41,19:09,8h 28m,1 stop,Business class,8590
+GoAir,12/01/2024,Bangalore,Pune,Kolkata → Jaipur,05:20,11:56,6h 36m,1 stop,In-flight meal included,3248
+IndiGo,20/10/2024,Delhi,Hyderabad,Mumbai → Cochin,09:56,11:40,2h 44m,non-stop,Business class,7834
+Air India,18/08/2024,Kolkata,Cochin,Chennai → Cochin,04:22,12:12,8h 50m,non-stop,Change airports,5421
+GoAir,25/05/2024,Delhi,Jaipur,Kolkata → Jaipur,12:38,00:58,12h 20m,2 stops,No info,10686
+GoAir,06/12/2024,Mumbai,Pune,Chennai → Goa,20:58,02:54,6h 56m,3 stops,In-flight meal included,8214
+Vistara,16/09/2024,Bangalore,Cochin,Kolkata → Cochin,00:29,02:20,2h 51m,non-stop,Business class,9422
+GoAir,03/11/2024,Bangalore,Jaipur,Chennai → Jaipur,08:32,16:42,8h 10m,2 stops,Red-eye flight,7285
+IndiGo,11/11/2024,Chennai,Pune,Chennai → Hyderabad,14:44,21:49,7h 5m,1 stop,No info,10045
+Vistara,17/11/2024,Delhi,Hyderabad,Bangalore → Goa,00:17,11:00,11h 43m,3 stops,No info,4000
+Air India,21/09/2024,Kolkata,Pune,Delhi → Cochin,20:32,22:56,2h 24m,1 stop,Change airports,13474
+Vistara,11/10/2024,Bangalore,Cochin,Chennai → Pune,01:20,11:06,10h 46m,3 stops,No info,10675
+GoAir,10/08/2024,Chennai,Jaipur,Chennai → Jaipur,16:00,02:30,10h 30m,1 stop,In-flight meal included,10940
+Air India,13/02/2024,Mumbai,Pune,Bangalore → Hyderabad,17:21,02:01,9h 40m,non-stop,Red-eye flight,8778
+IndiGo,19/12/2024,Kolkata,Cochin,Kolkata → Goa,03:30,10:28,7h 58m,2 stops,In-flight meal included,9542
+IndiGo,15/03/2024,Bangalore,Pune,Chennai → Jaipur,14:21,18:28,4h 7m,2 stops,Red-eye flight,10195
+Air India,04/06/2024,Kolkata,Goa,Bangalore → Hyderabad,14:21,17:58,3h 37m,2 stops,Change airports,8609
+GoAir,25/05/2024,Bangalore,Pune,Mumbai → Pune,08:10,09:21,1h 11m,1 stop,Business class,3204
+Vistara,05/05/2024,Kolkata,Pune,Chennai → Hyderabad,05:50,07:53,2h 3m,1 stop,Change airports,14663
+GoAir,16/01/2024,Delhi,Pune,Bangalore → Goa,21:30,08:32,11h 2m,2 stops,In-flight meal included,12308
+Air India,13/08/2024,Kolkata,Hyderabad,Bangalore → Goa,22:36,10:49,12h 13m,2 stops,No info,12939
+SpiceJet,25/10/2024,Mumbai,Jaipur,Delhi → Hyderabad,20:45,21:26,1h 41m,2 stops,Red-eye flight,12483
+Vistara,20/10/2024,Chennai,Hyderabad,Delhi → Jaipur,03:50,12:26,9h 36m,1 stop,In-flight meal included,7954
+Air India,20/11/2024,Mumbai,Cochin,Mumbai → Goa,15:20,00:28,9h 8m,2 stops,In-flight meal included,12388
+Vistara,27/08/2024,Delhi,Jaipur,Kolkata → Jaipur,11:01,21:17,10h 16m,2 stops,Change airports,6428
+SpiceJet,21/09/2024,Kolkata,Jaipur,Delhi → Jaipur,17:54,03:29,10h 35m,1 stop,No info,4644
+IndiGo,19/03/2024,Kolkata,Jaipur,Bangalore → Pune,10:53,21:45,11h 52m,1 stop,Business class,9335
+Vistara,18/07/2024,Mumbai,Goa,Chennai → Cochin,16:24,00:17,8h 53m,1 stop,Change airports,14039
+Vistara,14/09/2024,Bangalore,Jaipur,Mumbai → Cochin,18:12,21:49,3h 37m,1 stop,Change airports,9076
+Air India,05/08/2024,Chennai,Cochin,Mumbai → Jaipur,02:41,12:39,10h 58m,3 stops,Business class,10468
+GoAir,08/05/2024,Chennai,Jaipur,Bangalore → Goa,15:22,21:27,6h 5m,3 stops,In-flight meal included,10498
+IndiGo,08/07/2024,Bangalore,Hyderabad,Chennai → Goa,11:26,16:01,5h 35m,non-stop,No info,14615
+SpiceJet,23/01/2024,Mumbai,Cochin,Bangalore → Cochin,08:59,19:13,11h 14m,2 stops,No info,3943
+GoAir,20/03/2024,Chennai,Goa,Bangalore → Pune,19:30,03:46,8h 16m,1 stop,In-flight meal included,5979
+Vistara,23/03/2024,Mumbai,Pune,Delhi → Pune,12:08,13:34,1h 26m,1 stop,No info,13606
+IndiGo,04/02/2024,Chennai,Goa,Kolkata → Cochin,10:16,19:47,9h 31m,non-stop,In-flight meal included,10596
+IndiGo,20/03/2024,Bangalore,Goa,Mumbai → Cochin,13:32,22:49,9h 17m,3 stops,No info,10932
+IndiGo,24/04/2024,Mumbai,Hyderabad,Kolkata → Hyderabad,06:28,08:21,2h 53m,3 stops,No info,10791
+Vistara,12/06/2024,Bangalore,Cochin,Kolkata → Jaipur,08:53,09:47,1h 54m,2 stops,In-flight meal included,11811
+IndiGo,11/09/2024,Chennai,Cochin,Delhi → Hyderabad,03:57,09:43,6h 46m,2 stops,No info,4889
+Air India,06/06/2024,Chennai,Goa,Chennai → Hyderabad,07:17,14:05,7h 48m,2 stops,In-flight meal included,5256
+GoAir,26/03/2024,Bangalore,Cochin,Kolkata → Goa,09:46,18:18,9h 32m,2 stops,In-flight meal included,6387
+SpiceJet,24/02/2024,Mumbai,Goa,Mumbai → Jaipur,00:25,03:10,3h 45m,3 stops,Change airports,14476
+Vistara,15/02/2024,Bangalore,Hyderabad,Kolkata → Hyderabad,22:27,01:12,3h 45m,3 stops,Red-eye flight,14008
+Air India,25/08/2024,Bangalore,Pune,Bangalore → Goa,06:37,09:52,3h 15m,3 stops,No info,3221
+Vistara,01/10/2024,Delhi,Pune,Delhi → Hyderabad,02:48,07:04,5h 16m,non-stop,No info,6280
+GoAir,17/05/2024,Delhi,Cochin,Kolkata → Jaipur,21:31,22:10,1h 39m,3 stops,Business class,7515
+GoAir,07/02/2024,Mumbai,Jaipur,Chennai → Pune,11:10,15:50,4h 40m,1 stop,Business class,4117
+GoAir,21/03/2024,Kolkata,Goa,Bangalore → Pune,13:29,14:55,1h 26m,non-stop,No info,7550
+SpiceJet,27/09/2024,Mumbai,Pune,Chennai → Jaipur,13:31,17:18,4h 47m,1 stop,Change airports,11001
+GoAir,26/02/2024,Delhi,Goa,Chennai → Hyderabad,23:24,06:25,7h 1m,3 stops,No info,5767
+Air India,14/11/2024,Chennai,Pune,Mumbai → Cochin,20:39,02:54,6h 15m,2 stops,No info,11889
+IndiGo,13/04/2024,Mumbai,Goa,Chennai → Goa,01:09,13:55,12h 46m,3 stops,In-flight meal included,11151
+IndiGo,15/05/2024,Chennai,Jaipur,Bangalore → Pune,17:22,05:29,12h 7m,3 stops,In-flight meal included,8010
+GoAir,24/06/2024,Chennai,Cochin,Kolkata → Hyderabad,04:30,16:57,12h 27m,non-stop,Red-eye flight,4421
+GoAir,13/06/2024,Chennai,Jaipur,Bangalore → Hyderabad,16:23,19:43,3h 20m,non-stop,Change airports,12031
+GoAir,08/02/2024,Mumbai,Jaipur,Mumbai → Cochin,07:16,14:28,7h 12m,3 stops,Change airports,4869
+SpiceJet,08/10/2024,Chennai,Goa,Mumbai → Cochin,05:30,11:50,6h 20m,3 stops,Change airports,12744
+GoAir,11/10/2024,Chennai,Pune,Kolkata → Goa,03:10,09:15,6h 5m,3 stops,In-flight meal included,7779
+Vistara,22/02/2024,Mumbai,Hyderabad,Chennai → Pune,18:23,19:55,1h 32m,3 stops,Change airports,13460
+GoAir,22/05/2024,Delhi,Jaipur,Kolkata → Goa,20:38,23:15,3h 37m,2 stops,Business class,10148
+IndiGo,28/04/2024,Kolkata,Cochin,Kolkata → Jaipur,05:45,17:09,12h 24m,2 stops,In-flight meal included,14538
+Vistara,28/06/2024,Mumbai,Hyderabad,Chennai → Cochin,22:17,05:59,7h 42m,2 stops,No info,14530
+Air India,12/12/2024,Chennai,Pune,Kolkata → Pune,22:22,07:38,9h 16m,2 stops,Business class,3779
+SpiceJet,25/08/2024,Chennai,Pune,Bangalore → Hyderabad,11:44,20:23,9h 39m,1 stop,In-flight meal included,5837
+Air India,04/03/2024,Delhi,Pune,Bangalore → Goa,01:56,06:12,5h 16m,non-stop,Change airports,10979
+IndiGo,05/04/2024,Delhi,Hyderabad,Chennai → Jaipur,18:27,03:30,9h 3m,3 stops,No info,9494
+Vistara,21/08/2024,Mumbai,Hyderabad,Delhi → Hyderabad,22:21,06:48,8h 27m,1 stop,In-flight meal included,14119
+IndiGo,12/08/2024,Mumbai,Cochin,Kolkata → Jaipur,05:49,17:56,12h 7m,3 stops,In-flight meal included,3126
+Vistara,25/03/2024,Delhi,Cochin,Mumbai → Jaipur,18:50,21:39,3h 49m,2 stops,Red-eye flight,3846
+GoAir,24/05/2024,Bangalore,Pune,Bangalore → Goa,20:58,00:59,4h 1m,non-stop,Change airports,5659
+Vistara,09/12/2024,Delhi,Goa,Bangalore → Goa,10:10,19:36,9h 26m,3 stops,Business class,6612
+IndiGo,19/04/2024,Mumbai,Goa,Delhi → Cochin,19:25,00:38,5h 13m,non-stop,In-flight meal included,10982
+SpiceJet,17/02/2024,Delhi,Goa,Chennai → Jaipur,17:54,20:32,3h 38m,1 stop,Business class,4505
+SpiceJet,05/04/2024,Chennai,Jaipur,Delhi → Pune,05:32,09:01,4h 29m,2 stops,Change airports,2237
+Vistara,06/12/2024,Chennai,Jaipur,Kolkata → Pune,18:39,03:10,9h 31m,1 stop,Business class,3585
+GoAir,18/03/2024,Chennai,Goa,Kolkata → Pune,23:57,03:46,4h 49m,2 stops,Red-eye flight,12155
+Air India,25/11/2024,Delhi,Goa,Mumbai → Pune,23:18,10:56,11h 38m,1 stop,No info,12796
+GoAir,26/07/2024,Bangalore,Goa,Mumbai → Goa,09:31,14:35,5h 4m,1 stop,No info,3381
+GoAir,03/04/2024,Kolkata,Pune,Mumbai → Goa,03:20,13:14,10h 54m,non-stop,Change airports,4827
+SpiceJet,13/09/2024,Bangalore,Goa,Kolkata → Jaipur,09:07,20:20,11h 13m,3 stops,In-flight meal included,7224
+SpiceJet,10/11/2024,Bangalore,Cochin,Kolkata → Hyderabad,06:25,15:21,9h 56m,2 stops,Change airports,3277
+GoAir,08/08/2024,Mumbai,Pune,Bangalore → Pune,01:52,08:21,7h 29m,2 stops,Business class,3520
+SpiceJet,02/01/2024,Mumbai,Goa,Mumbai → Jaipur,11:57,13:28,2h 31m,2 stops,Red-eye flight,9384
+SpiceJet,12/12/2024,Kolkata,Goa,Mumbai → Hyderabad,01:04,04:22,3h 18m,1 stop,In-flight meal included,12505
+SpiceJet,27/02/2024,Mumbai,Pune,Kolkata → Hyderabad,12:01,19:27,7h 26m,non-stop,In-flight meal included,14017
+SpiceJet,20/05/2024,Chennai,Goa,Mumbai → Jaipur,05:21,08:19,3h 58m,1 stop,Change airports,7830
+Vistara,17/07/2024,Mumbai,Goa,Chennai → Cochin,23:22,00:35,1h 13m,non-stop,Red-eye flight,11328
+Air India,18/01/2024,Kolkata,Pune,Delhi → Goa,07:10,12:07,5h 57m,3 stops,Business class,3924
+Vistara,08/08/2024,Delhi,Pune,Mumbai → Jaipur,06:03,15:32,9h 29m,non-stop,Change airports,10421
+SpiceJet,04/01/2024,Bangalore,Jaipur,Chennai → Hyderabad,11:04,16:40,5h 36m,3 stops,Red-eye flight,2633
+SpiceJet,12/12/2024,Bangalore,Goa,Mumbai → Cochin,17:52,23:47,6h 55m,3 stops,Business class,5064
+IndiGo,24/02/2024,Mumbai,Hyderabad,Mumbai → Jaipur,02:39,09:01,7h 22m,2 stops,Business class,7843
+IndiGo,08/06/2024,Delhi,Goa,Bangalore → Jaipur,22:10,03:14,5h 4m,non-stop,Business class,5638
+GoAir,01/02/2024,Delhi,Cochin,Bangalore → Goa,21:40,06:54,9h 14m,3 stops,Change airports,3675
+IndiGo,10/04/2024,Mumbai,Hyderabad,Bangalore → Jaipur,15:33,02:05,11h 32m,2 stops,Business class,14189
+GoAir,12/10/2024,Delhi,Pune,Chennai → Goa,09:29,11:31,2h 2m,2 stops,Change airports,5541
+Air India,04/02/2024,Bangalore,Jaipur,Bangalore → Hyderabad,13:16,01:54,12h 38m,1 stop,No info,10179
+GoAir,28/04/2024,Chennai,Hyderabad,Kolkata → Cochin,08:01,18:38,10h 37m,3 stops,Change airports,8923
+IndiGo,02/03/2024,Kolkata,Cochin,Bangalore → Cochin,23:24,05:21,6h 57m,2 stops,Red-eye flight,6267
+SpiceJet,23/09/2024,Mumbai,Cochin,Kolkata → Hyderabad,11:42,20:57,9h 15m,2 stops,Red-eye flight,12868
+GoAir,18/03/2024,Chennai,Goa,Mumbai → Jaipur,02:00,09:02,7h 2m,non-stop,Red-eye flight,5590
+Air India,26/08/2024,Bangalore,Jaipur,Kolkata → Goa,09:06,18:51,9h 45m,non-stop,Red-eye flight,2072
+IndiGo,10/04/2024,Bangalore,Jaipur,Mumbai → Goa,23:35,11:24,12h 49m,2 stops,Red-eye flight,13443
+Vistara,25/12/2024,Delhi,Pune,Bangalore → Jaipur,11:30,14:17,3h 47m,2 stops,Business class,2374
+Air India,01/06/2024,Mumbai,Jaipur,Bangalore → Jaipur,12:56,22:22,10h 26m,1 stop,In-flight meal included,4173
+Vistara,26/02/2024,Mumbai,Cochin,Kolkata → Goa,02:44,04:12,2h 28m,non-stop,Business class,8002
+Air India,19/07/2024,Delhi,Jaipur,Bangalore → Hyderabad,08:38,09:45,1h 7m,3 stops,No info,10359
+IndiGo,09/02/2024,Bangalore,Jaipur,Mumbai → Jaipur,12:29,22:53,10h 24m,1 stop,No info,13030
+GoAir,15/04/2024,Kolkata,Cochin,Kolkata → Hyderabad,00:29,04:38,4h 9m,non-stop,No info,2915
+GoAir,28/10/2024,Bangalore,Jaipur,Mumbai → Cochin,22:40,23:39,1h 59m,3 stops,No info,4615
+IndiGo,20/02/2024,Chennai,Pune,Delhi → Cochin,23:40,02:33,3h 53m,non-stop,Business class,7648
+SpiceJet,23/04/2024,Kolkata,Jaipur,Mumbai → Jaipur,04:49,12:06,8h 17m,2 stops,Red-eye flight,8865
+Vistara,05/05/2024,Mumbai,Pune,Kolkata → Jaipur,19:18,07:03,12h 45m,2 stops,Business class,9418
+GoAir,23/08/2024,Chennai,Pune,Mumbai → Jaipur,09:49,13:21,4h 32m,non-stop,Business class,10182
+IndiGo,01/05/2024,Mumbai,Goa,Mumbai → Jaipur,23:06,00:31,1h 25m,1 stop,In-flight meal included,11760
+Vistara,21/09/2024,Kolkata,Hyderabad,Kolkata → Jaipur,19:23,21:33,2h 10m,1 stop,In-flight meal included,14950
+SpiceJet,11/02/2024,Delhi,Cochin,Chennai → Pune,20:21,00:35,4h 14m,1 stop,Change airports,8120
+GoAir,23/06/2024,Bangalore,Jaipur,Mumbai → Hyderabad,05:33,06:59,1h 26m,2 stops,In-flight meal included,13301
+Air India,24/03/2024,Chennai,Cochin,Bangalore → Jaipur,04:48,07:51,3h 3m,3 stops,No info,14883
+IndiGo,03/09/2024,Delhi,Pune,Bangalore → Jaipur,11:35,19:28,8h 53m,non-stop,Business class,13755
+IndiGo,05/01/2024,Bangalore,Cochin,Mumbai → Hyderabad,11:38,17:01,6h 23m,2 stops,Business class,5416
+Air India,05/04/2024,Delhi,Goa,Chennai → Cochin,04:24,10:34,6h 10m,2 stops,No info,8116
+Vistara,06/08/2024,Chennai,Cochin,Bangalore → Pune,09:47,10:59,1h 12m,3 stops,Business class,12735
+Air India,09/10/2024,Delhi,Hyderabad,Mumbai → Jaipur,01:41,02:06,1h 25m,non-stop,Change airports,10699
+Vistara,13/03/2024,Bangalore,Pune,Delhi → Goa,19:41,21:33,2h 52m,1 stop,Change airports,11110
+Vistara,17/02/2024,Mumbai,Cochin,Bangalore → Cochin,21:49,03:37,6h 48m,non-stop,Change airports,7300
+GoAir,09/12/2024,Chennai,Hyderabad,Delhi → Pune,23:03,11:16,12h 13m,2 stops,No info,7618
+Air India,24/07/2024,Delhi,Pune,Chennai → Cochin,06:37,07:06,1h 29m,3 stops,No info,8360
+IndiGo,12/11/2024,Chennai,Jaipur,Chennai → Hyderabad,15:05,03:05,12h 0m,1 stop,No info,5532
+IndiGo,17/02/2024,Delhi,Goa,Delhi → Cochin,09:56,13:39,4h 43m,non-stop,Business class,5730
+SpiceJet,06/03/2024,Chennai,Cochin,Kolkata → Hyderabad,11:27,15:37,4h 10m,2 stops,Business class,6518
+Air India,22/07/2024,Delhi,Pune,Bangalore → Jaipur,09:53,11:31,2h 38m,3 stops,Red-eye flight,6824
+Vistara,19/03/2024,Delhi,Pune,Delhi → Jaipur,17:50,22:12,5h 22m,3 stops,Business class,4160
+GoAir,15/09/2024,Mumbai,Goa,Bangalore → Hyderabad,12:21,20:03,8h 42m,non-stop,No info,4549
+SpiceJet,16/10/2024,Chennai,Goa,Kolkata → Pune,15:36,02:15,11h 39m,2 stops,Business class,7929
+SpiceJet,27/12/2024,Kolkata,Hyderabad,Chennai → Hyderabad,17:11,03:14,10h 3m,2 stops,Change airports,3476
+Vistara,21/07/2024,Bangalore,Jaipur,Mumbai → Pune,15:32,17:03,2h 31m,1 stop,In-flight meal included,2801
+SpiceJet,12/12/2024,Delhi,Cochin,Delhi → Jaipur,13:15,17:44,4h 29m,2 stops,In-flight meal included,8841
+SpiceJet,26/11/2024,Kolkata,Pune,Chennai → Hyderabad,19:55,00:09,5h 14m,2 stops,In-flight meal included,8409
+SpiceJet,26/02/2024,Mumbai,Goa,Mumbai → Hyderabad,06:56,14:32,8h 36m,3 stops,In-flight meal included,3354
+Vistara,20/07/2024,Kolkata,Goa,Mumbai → Hyderabad,04:36,16:42,12h 6m,3 stops,Red-eye flight,3059
+GoAir,24/04/2024,Mumbai,Hyderabad,Delhi → Jaipur,06:28,17:37,11h 9m,3 stops,Business class,12535
+GoAir,23/03/2024,Bangalore,Goa,Mumbai → Jaipur,15:33,23:00,8h 27m,3 stops,In-flight meal included,9637
+SpiceJet,28/07/2024,Kolkata,Hyderabad,Bangalore → Goa,18:11,03:26,9h 15m,1 stop,Business class,8764
+GoAir,26/01/2024,Delhi,Cochin,Mumbai → Hyderabad,15:15,02:35,11h 20m,2 stops,Change airports,14652
+GoAir,17/06/2024,Bangalore,Goa,Delhi → Goa,02:41,11:09,9h 28m,1 stop,No info,10348
+GoAir,17/10/2024,Bangalore,Cochin,Chennai → Hyderabad,23:21,04:07,5h 46m,non-stop,Red-eye flight,11757
+IndiGo,10/11/2024,Chennai,Pune,Bangalore → Goa,02:31,07:26,5h 55m,1 stop,In-flight meal included,12289
+GoAir,18/07/2024,Delhi,Pune,Kolkata → Jaipur,20:38,04:30,8h 52m,3 stops,In-flight meal included,9239
+IndiGo,12/09/2024,Delhi,Goa,Bangalore → Pune,09:18,16:30,7h 12m,1 stop,Business class,7317
+GoAir,24/02/2024,Delhi,Cochin,Mumbai → Jaipur,09:06,20:05,11h 59m,non-stop,Change airports,6982
+Air India,06/02/2024,Kolkata,Jaipur,Mumbai → Goa,18:14,22:47,4h 33m,1 stop,Business class,10828
+SpiceJet,27/12/2024,Kolkata,Jaipur,Delhi → Jaipur,05:42,14:53,9h 11m,1 stop,Business class,6062
+SpiceJet,03/12/2024,Mumbai,Cochin,Delhi → Goa,02:23,08:13,6h 50m,2 stops,In-flight meal included,4597
+SpiceJet,20/07/2024,Bangalore,Goa,Bangalore → Pune,01:17,03:37,2h 20m,3 stops,Change airports,4865
+Vistara,12/08/2024,Delhi,Hyderabad,Chennai → Pune,00:45,06:51,6h 6m,2 stops,Change airports,2218
+GoAir,22/12/2024,Bangalore,Jaipur,Chennai → Jaipur,12:55,13:36,1h 41m,3 stops,Business class,9178
+IndiGo,17/04/2024,Delhi,Cochin,Chennai → Jaipur,01:46,12:56,11h 10m,3 stops,Change airports,13063
+SpiceJet,28/07/2024,Chennai,Pune,Bangalore → Hyderabad,14:49,16:38,2h 49m,1 stop,Red-eye flight,11415
+IndiGo,20/10/2024,Bangalore,Pune,Kolkata → Jaipur,19:29,06:25,11h 56m,1 stop,Red-eye flight,6283
+Air India,27/04/2024,Delhi,Hyderabad,Chennai → Goa,02:00,05:13,3h 13m,3 stops,In-flight meal included,13527
+Air India,24/07/2024,Delhi,Pune,Kolkata → Pune,17:27,19:56,2h 29m,non-stop,Business class,10097
+Air India,27/09/2024,Delhi,Cochin,Bangalore → Jaipur,18:06,00:31,6h 25m,2 stops,Change airports,14813
+Air India,04/12/2024,Bangalore,Pune,Delhi → Pune,11:11,14:18,3h 7m,non-stop,In-flight meal included,7739
+Vistara,06/06/2024,Kolkata,Cochin,Chennai → Goa,10:09,12:17,2h 8m,3 stops,Business class,14107
+SpiceJet,12/04/2024,Kolkata,Jaipur,Kolkata → Hyderabad,12:55,20:20,8h 25m,3 stops,Change airports,6981
+Air India,03/03/2024,Mumbai,Goa,Kolkata → Jaipur,07:24,08:49,1h 25m,3 stops,Change airports,9677
+Air India,01/08/2024,Mumbai,Goa,Mumbai → Pune,03:13,08:18,5h 5m,2 stops,Business class,11294
+IndiGo,21/01/2024,Kolkata,Hyderabad,Delhi → Cochin,10:47,18:28,8h 41m,non-stop,Red-eye flight,4153
+IndiGo,24/06/2024,Mumbai,Goa,Kolkata → Pune,22:16,04:28,6h 12m,1 stop,Business class,2946
+SpiceJet,16/09/2024,Mumbai,Jaipur,Kolkata → Cochin,06:38,10:07,4h 29m,2 stops,Red-eye flight,5330
+GoAir,18/04/2024,Chennai,Pune,Delhi → Jaipur,00:40,09:52,9h 12m,1 stop,Change airports,2581
+Vistara,25/08/2024,Chennai,Hyderabad,Chennai → Jaipur,04:17,06:22,2h 5m,3 stops,In-flight meal included,7375
+Air India,10/07/2024,Delhi,Hyderabad,Mumbai → Hyderabad,07:11,13:28,6h 17m,2 stops,In-flight meal included,8366
+Air India,01/08/2024,Chennai,Hyderabad,Bangalore → Goa,04:30,08:09,4h 39m,3 stops,Change airports,13153
+IndiGo,16/06/2024,Bangalore,Goa,Delhi → Jaipur,13:14,23:37,10h 23m,1 stop,No info,2018
+SpiceJet,25/06/2024,Delhi,Hyderabad,Chennai → Cochin,21:24,03:45,6h 21m,non-stop,Business class,4083
+GoAir,01/08/2024,Delhi,Cochin,Kolkata → Hyderabad,10:31,13:26,3h 55m,non-stop,Business class,4867
+Vistara,19/07/2024,Bangalore,Jaipur,Chennai → Hyderabad,06:11,10:09,4h 58m,non-stop,No info,11730
+SpiceJet,03/01/2024,Bangalore,Pune,Bangalore → Pune,16:23,23:47,7h 24m,3 stops,Business class,12322
+Vistara,13/05/2024,Bangalore,Pune,Kolkata → Goa,01:31,03:21,2h 50m,non-stop,Business class,2960
+GoAir,18/10/2024,Bangalore,Cochin,Delhi → Cochin,02:57,08:40,6h 43m,3 stops,Change airports,12094
+Air India,27/02/2024,Mumbai,Jaipur,Bangalore → Jaipur,04:16,13:42,9h 26m,1 stop,No info,10974
+Air India,02/06/2024,Mumbai,Pune,Bangalore → Jaipur,03:46,15:30,12h 44m,2 stops,Business class,13628
+Air India,14/09/2024,Delhi,Jaipur,Delhi → Cochin,23:15,07:46,8h 31m,non-stop,Red-eye flight,3004
+SpiceJet,13/02/2024,Kolkata,Hyderabad,Bangalore → Cochin,22:30,23:03,1h 33m,3 stops,Change airports,8498
+GoAir,22/03/2024,Delhi,Goa,Mumbai → Jaipur,04:17,10:24,6h 7m,2 stops,Change airports,11448
+SpiceJet,02/05/2024,Bangalore,Cochin,Mumbai → Cochin,04:18,13:58,9h 40m,non-stop,Business class,8572
+SpiceJet,16/09/2024,Kolkata,Pune,Bangalore → Goa,22:14,06:58,8h 44m,1 stop,No info,2440
+GoAir,14/07/2024,Mumbai,Cochin,Bangalore → Hyderabad,14:43,00:54,10h 11m,2 stops,Change airports,10996
+IndiGo,14/11/2024,Bangalore,Jaipur,Chennai → Goa,20:47,03:37,7h 50m,2 stops,Change airports,13364
+GoAir,12/07/2024,Kolkata,Hyderabad,Bangalore → Hyderabad,10:02,18:57,8h 55m,non-stop,Change airports,2307
+SpiceJet,16/05/2024,Delhi,Goa,Delhi → Goa,09:40,14:01,5h 21m,2 stops,In-flight meal included,8349
+Air India,19/07/2024,Delhi,Hyderabad,Kolkata → Goa,21:48,02:59,5h 11m,2 stops,No info,12911
+Air India,20/02/2024,Kolkata,Cochin,Kolkata → Jaipur,14:23,19:24,5h 1m,2 stops,Red-eye flight,12302
+Air India,02/12/2024,Chennai,Jaipur,Chennai → Cochin,08:16,16:16,8h 0m,non-stop,In-flight meal included,10326
+GoAir,05/01/2024,Mumbai,Jaipur,Chennai → Jaipur,17:41,20:49,3h 8m,1 stop,Business class,14612
+SpiceJet,17/01/2024,Chennai,Pune,Bangalore → Pune,03:27,14:53,11h 26m,non-stop,In-flight meal included,3189
+Vistara,28/01/2024,Chennai,Hyderabad,Mumbai → Hyderabad,22:46,23:02,1h 16m,1 stop,Business class,12541
+Vistara,26/07/2024,Mumbai,Goa,Chennai → Goa,11:11,16:04,5h 53m,1 stop,No info,8876
+Vistara,01/04/2024,Kolkata,Jaipur,Bangalore → Jaipur,09:48,15:55,6h 7m,3 stops,In-flight meal included,3455
+Air India,19/10/2024,Mumbai,Goa,Chennai → Cochin,23:55,01:21,2h 26m,1 stop,Change airports,10518
+GoAir,02/11/2024,Mumbai,Pune,Delhi → Pune,18:14,05:43,11h 29m,3 stops,Business class,2210
+IndiGo,12/01/2024,Bangalore,Goa,Delhi → Jaipur,21:11,05:48,8h 37m,3 stops,No info,9099
+Air India,22/01/2024,Kolkata,Pune,Delhi → Goa,17:00,01:52,8h 52m,1 stop,No info,3944
+SpiceJet,16/03/2024,Chennai,Jaipur,Chennai → Goa,02:32,11:14,9h 42m,non-stop,In-flight meal included,14090
+Vistara,21/12/2024,Mumbai,Cochin,Delhi → Pune,18:16,22:39,4h 23m,3 stops,Red-eye flight,13657
+Vistara,10/07/2024,Kolkata,Pune,Bangalore → Hyderabad,00:38,06:04,6h 26m,2 stops,Change airports,3062
+GoAir,17/05/2024,Kolkata,Cochin,Bangalore → Cochin,17:04,18:31,1h 27m,3 stops,Business class,4579
+Air India,05/04/2024,Mumbai,Pune,Bangalore → Jaipur,07:53,18:39,11h 46m,3 stops,Red-eye flight,7538
+IndiGo,27/01/2024,Chennai,Hyderabad,Mumbai → Cochin,05:27,16:10,11h 43m,non-stop,In-flight meal included,9744
+Air India,17/09/2024,Bangalore,Jaipur,Bangalore → Jaipur,14:10,01:08,11h 58m,1 stop,Change airports,4880
+GoAir,07/02/2024,Kolkata,Pune,Delhi → Hyderabad,16:29,02:21,10h 52m,non-stop,Red-eye flight,2535
+Air India,21/10/2024,Chennai,Hyderabad,Bangalore → Cochin,05:40,07:45,2h 5m,3 stops,No info,10995
+SpiceJet,14/05/2024,Mumbai,Jaipur,Bangalore → Pune,12:22,23:01,11h 39m,2 stops,No info,10750
+IndiGo,10/03/2024,Chennai,Hyderabad,Mumbai → Hyderabad,05:11,09:35,4h 24m,non-stop,Red-eye flight,13998
+IndiGo,01/04/2024,Delhi,Hyderabad,Bangalore → Hyderabad,18:21,02:23,8h 2m,3 stops,Red-eye flight,13522
+IndiGo,01/06/2024,Bangalore,Cochin,Mumbai → Jaipur,09:04,11:39,2h 35m,non-stop,Change airports,4361
+IndiGo,16/08/2024,Bangalore,Goa,Kolkata → Cochin,06:04,12:21,6h 17m,1 stop,Change airports,10257
+IndiGo,18/01/2024,Mumbai,Cochin,Mumbai → Jaipur,10:00,16:27,6h 27m,3 stops,Change airports,14504
+Air India,22/12/2024,Chennai,Hyderabad,Delhi → Jaipur,07:18,09:02,2h 44m,3 stops,No info,12887
+SpiceJet,09/05/2024,Mumbai,Cochin,Delhi → Jaipur,21:20,22:39,1h 19m,non-stop,Red-eye flight,7916
+IndiGo,07/02/2024,Mumbai,Goa,Mumbai → Pune,01:52,04:45,3h 53m,non-stop,No info,13435
+SpiceJet,08/09/2024,Delhi,Goa,Bangalore → Hyderabad,12:43,00:50,12h 7m,1 stop,Red-eye flight,4201
+Vistara,07/06/2024,Delhi,Cochin,Bangalore → Jaipur,02:17,05:27,3h 10m,3 stops,Change airports,8685
+IndiGo,09/03/2024,Delhi,Jaipur,Bangalore → Hyderabad,16:59,01:23,9h 24m,2 stops,Business class,3164
+Vistara,04/10/2024,Kolkata,Pune,Bangalore → Cochin,15:08,19:24,4h 16m,3 stops,No info,6584
+SpiceJet,12/02/2024,Bangalore,Cochin,Delhi → Jaipur,02:57,13:43,11h 46m,2 stops,Change airports,10174
+IndiGo,27/10/2024,Delhi,Goa,Delhi → Pune,03:30,11:30,8h 0m,3 stops,In-flight meal included,6559
+Vistara,14/08/2024,Delhi,Hyderabad,Chennai → Hyderabad,16:59,23:44,7h 45m,2 stops,In-flight meal included,5675
+Air India,08/12/2024,Delhi,Pune,Kolkata → Goa,03:46,07:48,4h 2m,2 stops,Red-eye flight,2270
+Air India,05/09/2024,Delhi,Jaipur,Chennai → Goa,11:25,17:03,6h 38m,2 stops,Change airports,6063
+Vistara,07/06/2024,Mumbai,Pune,Kolkata → Pune,10:19,15:47,5h 28m,3 stops,Business class,13200
+Vistara,03/12/2024,Delhi,Jaipur,Delhi → Goa,23:16,02:15,3h 59m,3 stops,Red-eye flight,2439
+SpiceJet,19/06/2024,Kolkata,Cochin,Kolkata → Goa,04:26,13:56,9h 30m,3 stops,Business class,9248
+Air India,04/02/2024,Bangalore,Hyderabad,Chennai → Jaipur,16:48,04:58,12h 10m,1 stop,Red-eye flight,2031
+Air India,13/04/2024,Bangalore,Cochin,Mumbai → Goa,03:21,07:31,4h 10m,2 stops,In-flight meal included,14505
+Vistara,06/09/2024,Chennai,Jaipur,Mumbai → Pune,01:59,04:17,3h 18m,3 stops,No info,6738
+SpiceJet,20/12/2024,Delhi,Goa,Delhi → Goa,21:41,08:05,11h 24m,non-stop,Business class,2934
+GoAir,08/07/2024,Bangalore,Cochin,Mumbai → Cochin,04:59,05:21,1h 22m,1 stop,No info,4984
+Vistara,05/01/2024,Kolkata,Pune,Chennai → Jaipur,06:22,10:34,4h 12m,2 stops,No info,13766
+GoAir,10/03/2024,Delhi,Cochin,Delhi → Pune,06:08,18:25,12h 17m,non-stop,Red-eye flight,6417
+GoAir,02/06/2024,Delhi,Goa,Bangalore → Cochin,13:13,17:45,4h 32m,2 stops,In-flight meal included,6904
+IndiGo,15/07/2024,Bangalore,Cochin,Bangalore → Cochin,08:37,19:18,11h 41m,2 stops,No info,12638
+SpiceJet,23/03/2024,Kolkata,Hyderabad,Chennai → Jaipur,19:56,03:42,8h 46m,2 stops,No info,4775
+GoAir,01/11/2024,Delhi,Hyderabad,Delhi → Goa,02:21,04:49,2h 28m,2 stops,Business class,4454
+IndiGo,15/02/2024,Kolkata,Cochin,Delhi → Cochin,12:00,20:39,8h 39m,non-stop,In-flight meal included,5836
+GoAir,12/12/2024,Mumbai,Goa,Bangalore → Pune,06:27,13:43,7h 16m,2 stops,In-flight meal included,14109
+Air India,16/01/2024,Mumbai,Goa,Bangalore → Pune,22:38,10:01,12h 23m,non-stop,No info,13124
+SpiceJet,28/12/2024,Mumbai,Hyderabad,Delhi → Jaipur,12:02,20:19,8h 17m,1 stop,Change airports,11393
+IndiGo,14/04/2024,Mumbai,Pune,Mumbai → Pune,21:31,02:08,5h 37m,2 stops,In-flight meal included,5440
+Vistara,07/12/2024,Chennai,Pune,Kolkata → Jaipur,15:08,23:02,8h 54m,2 stops,In-flight meal included,14137
+IndiGo,20/12/2024,Delhi,Hyderabad,Bangalore → Hyderabad,13:31,00:28,11h 57m,1 stop,Change airports,7138
+SpiceJet,26/11/2024,Delhi,Goa,Chennai → Pune,21:01,06:39,9h 38m,3 stops,Red-eye flight,3631
+GoAir,05/05/2024,Delhi,Goa,Bangalore → Pune,04:14,12:10,8h 56m,1 stop,No info,6594
+SpiceJet,08/08/2024,Bangalore,Goa,Mumbai → Pune,22:48,04:13,6h 25m,non-stop,No info,4768
+Air India,27/03/2024,Delhi,Cochin,Delhi → Cochin,02:52,10:45,8h 53m,1 stop,No info,14758
+Vistara,17/09/2024,Mumbai,Pune,Chennai → Hyderabad,07:52,13:42,6h 50m,non-stop,In-flight meal included,8666
+SpiceJet,27/09/2024,Kolkata,Cochin,Chennai → Goa,20:47,01:43,5h 56m,3 stops,In-flight meal included,10601
+GoAir,01/03/2024,Mumbai,Pune,Chennai → Pune,12:25,17:50,5h 25m,3 stops,Change airports,6908
+IndiGo,08/08/2024,Kolkata,Pune,Bangalore → Jaipur,19:11,05:20,10h 9m,1 stop,Business class,2081
+Air India,21/12/2024,Delhi,Cochin,Chennai → Hyderabad,12:38,20:32,8h 54m,non-stop,In-flight meal included,6369
+SpiceJet,09/03/2024,Delhi,Goa,Delhi → Jaipur,02:50,14:05,12h 15m,2 stops,Red-eye flight,2113
+Vistara,22/04/2024,Bangalore,Cochin,Mumbai → Hyderabad,02:40,10:52,8h 12m,non-stop,Change airports,8104
+SpiceJet,22/04/2024,Chennai,Cochin,Bangalore → Jaipur,19:11,03:25,8h 14m,3 stops,Business class,5683
+SpiceJet,01/03/2024,Chennai,Jaipur,Mumbai → Jaipur,02:12,13:40,11h 28m,1 stop,Change airports,6284
+SpiceJet,27/04/2024,Bangalore,Pune,Mumbai → Cochin,22:06,00:16,2h 10m,3 stops,Business class,6982
+IndiGo,19/01/2024,Kolkata,Jaipur,Bangalore → Goa,13:00,22:57,9h 57m,3 stops,In-flight meal included,6904
+IndiGo,25/06/2024,Bangalore,Jaipur,Kolkata → Jaipur,02:58,04:07,2h 9m,2 stops,In-flight meal included,2999
+Vistara,16/03/2024,Mumbai,Goa,Kolkata → Pune,03:40,04:07,1h 27m,3 stops,Change airports,5552
+IndiGo,15/03/2024,Bangalore,Goa,Kolkata → Jaipur,22:12,23:10,1h 58m,2 stops,No info,3851
+SpiceJet,21/02/2024,Chennai,Jaipur,Delhi → Pune,08:54,20:29,12h 35m,3 stops,Red-eye flight,11388
+Vistara,15/06/2024,Mumbai,Jaipur,Chennai → Jaipur,01:52,08:09,7h 17m,non-stop,No info,12028
+SpiceJet,27/07/2024,Chennai,Cochin,Delhi → Pune,09:14,17:49,8h 35m,2 stops,No info,10124
+GoAir,15/08/2024,Mumbai,Cochin,Mumbai → Hyderabad,22:03,01:37,3h 34m,non-stop,Change airports,7729
+IndiGo,09/08/2024,Mumbai,Pune,Chennai → Cochin,23:56,04:07,5h 11m,1 stop,Business class,9405
+Air India,08/07/2024,Delhi,Pune,Kolkata → Cochin,13:11,16:54,3h 43m,non-stop,Red-eye flight,8235
+SpiceJet,15/05/2024,Kolkata,Pune,Kolkata → Jaipur,09:26,15:37,6h 11m,non-stop,Red-eye flight,5778
+GoAir,26/11/2024,Bangalore,Cochin,Chennai → Hyderabad,23:13,01:13,2h 0m,3 stops,In-flight meal included,3082
+IndiGo,07/12/2024,Delhi,Pune,Kolkata → Hyderabad,22:53,06:40,8h 47m,2 stops,Red-eye flight,14254
+SpiceJet,16/11/2024,Kolkata,Goa,Mumbai → Jaipur,06:16,09:40,3h 24m,3 stops,Business class,8984
+GoAir,20/10/2024,Chennai,Cochin,Chennai → Cochin,08:55,15:56,7h 1m,non-stop,No info,2887
+Air India,07/02/2024,Mumbai,Cochin,Bangalore → Goa,19:56,01:39,6h 43m,1 stop,Red-eye flight,12769
+Air India,12/05/2024,Bangalore,Goa,Bangalore → Jaipur,07:30,12:22,5h 52m,non-stop,Business class,11345
+Air India,03/04/2024,Delhi,Jaipur,Mumbai → Goa,07:21,09:32,2h 11m,2 stops,Change airports,4386
+IndiGo,19/10/2024,Delhi,Jaipur,Mumbai → Hyderabad,03:51,07:38,4h 47m,3 stops,In-flight meal included,4880
+Air India,17/02/2024,Delhi,Hyderabad,Kolkata → Pune,05:13,06:56,1h 43m,1 stop,In-flight meal included,2469
+GoAir,23/07/2024,Delhi,Hyderabad,Chennai → Goa,07:38,10:54,3h 16m,non-stop,In-flight meal included,14814
+Air India,11/05/2024,Chennai,Hyderabad,Bangalore → Pune,08:34,17:25,9h 51m,1 stop,Business class,7010
+IndiGo,01/07/2024,Mumbai,Hyderabad,Delhi → Jaipur,23:01,01:24,2h 23m,3 stops,Business class,2177
+Vistara,23/08/2024,Mumbai,Pune,Mumbai → Goa,15:50,20:27,5h 37m,3 stops,Business class,3926
+IndiGo,13/10/2024,Kolkata,Hyderabad,Mumbai → Hyderabad,03:57,15:23,12h 26m,3 stops,In-flight meal included,5992
+Vistara,07/01/2024,Delhi,Pune,Bangalore → Cochin,15:09,03:34,12h 25m,3 stops,No info,7924
+IndiGo,28/06/2024,Chennai,Pune,Mumbai → Cochin,16:08,17:50,1h 42m,1 stop,Red-eye flight,11139
+SpiceJet,10/08/2024,Kolkata,Hyderabad,Bangalore → Hyderabad,04:31,08:59,4h 28m,3 stops,In-flight meal included,7888
+GoAir,19/11/2024,Chennai,Jaipur,Delhi → Hyderabad,18:04,05:56,11h 52m,non-stop,In-flight meal included,9783
+Vistara,20/01/2024,Bangalore,Jaipur,Delhi → Pune,07:33,19:38,12h 5m,non-stop,Business class,12551
+SpiceJet,19/03/2024,Chennai,Hyderabad,Kolkata → Goa,19:35,07:33,12h 58m,2 stops,In-flight meal included,9908
+GoAir,06/08/2024,Chennai,Jaipur,Delhi → Goa,06:41,17:35,11h 54m,non-stop,Business class,12366
+SpiceJet,23/05/2024,Kolkata,Hyderabad,Kolkata → Hyderabad,19:09,05:58,10h 49m,3 stops,No info,8161
+IndiGo,07/02/2024,Bangalore,Hyderabad,Delhi → Goa,06:16,09:14,3h 58m,3 stops,Red-eye flight,4894
+IndiGo,15/05/2024,Chennai,Cochin,Bangalore → Jaipur,16:39,02:58,10h 19m,1 stop,In-flight meal included,4361
+SpiceJet,24/05/2024,Kolkata,Pune,Chennai → Pune,22:41,04:37,6h 56m,2 stops,Change airports,5417
+GoAir,26/05/2024,Delhi,Cochin,Chennai → Pune,12:16,18:22,6h 6m,2 stops,No info,4269
+IndiGo,05/07/2024,Mumbai,Jaipur,Kolkata → Jaipur,18:36,04:54,10h 18m,2 stops,No info,2483
+SpiceJet,28/06/2024,Bangalore,Cochin,Kolkata → Jaipur,01:16,08:25,7h 9m,2 stops,Red-eye flight,14531
+SpiceJet,05/06/2024,Bangalore,Hyderabad,Mumbai → Jaipur,05:35,11:26,6h 51m,2 stops,No info,9305
+Air India,06/09/2024,Mumbai,Pune,Mumbai → Cochin,03:51,13:52,10h 1m,non-stop,Business class,8559
+IndiGo,11/12/2024,Chennai,Hyderabad,Kolkata → Pune,16:25,02:25,10h 0m,3 stops,No info,2295
+GoAir,16/10/2024,Kolkata,Goa,Chennai → Pune,05:49,17:12,12h 23m,2 stops,In-flight meal included,4246
+Air India,12/05/2024,Chennai,Pune,Mumbai → Pune,05:45,12:27,7h 42m,1 stop,Change airports,9253
+Vistara,16/06/2024,Bangalore,Goa,Kolkata → Jaipur,03:24,10:28,7h 4m,1 stop,In-flight meal included,9298
+Air India,22/11/2024,Mumbai,Cochin,Bangalore → Jaipur,05:56,07:59,2h 3m,3 stops,Change airports,14063
+SpiceJet,09/12/2024,Chennai,Goa,Chennai → Jaipur,12:58,21:58,9h 0m,1 stop,Red-eye flight,12502
+SpiceJet,27/09/2024,Mumbai,Cochin,Bangalore → Goa,01:19,05:30,4h 11m,1 stop,Change airports,2713
+IndiGo,27/05/2024,Bangalore,Jaipur,Kolkata → Jaipur,09:24,13:30,4h 6m,non-stop,In-flight meal included,7736
+IndiGo,21/09/2024,Bangalore,Pune,Kolkata → Cochin,22:57,10:25,12h 28m,1 stop,No info,9560
+IndiGo,21/04/2024,Mumbai,Cochin,Chennai → Goa,14:07,00:11,10h 4m,1 stop,Business class,9308
+IndiGo,07/07/2024,Kolkata,Hyderabad,Kolkata → Pune,12:23,00:06,12h 43m,1 stop,Business class,7294
+GoAir,02/10/2024,Mumbai,Pune,Chennai → Jaipur,06:28,12:26,6h 58m,2 stops,In-flight meal included,13596
+Air India,19/05/2024,Kolkata,Pune,Kolkata → Jaipur,12:14,17:26,5h 12m,1 stop,Business class,2403
+Air India,07/06/2024,Chennai,Jaipur,Mumbai → Pune,01:44,05:36,4h 52m,2 stops,Red-eye flight,10819
+IndiGo,25/06/2024,Chennai,Pune,Bangalore → Goa,05:02,07:08,2h 6m,3 stops,Red-eye flight,14174
+GoAir,13/06/2024,Delhi,Jaipur,Mumbai → Pune,09:40,20:30,11h 50m,3 stops,In-flight meal included,13409
+IndiGo,20/08/2024,Chennai,Cochin,Kolkata → Hyderabad,10:40,21:19,11h 39m,3 stops,Change airports,7586
+Air India,07/04/2024,Bangalore,Jaipur,Chennai → Cochin,03:45,07:51,4h 6m,3 stops,Business class,2621
+SpiceJet,08/12/2024,Delhi,Jaipur,Bangalore → Cochin,00:21,01:32,1h 11m,3 stops,No info,2690
+SpiceJet,08/06/2024,Mumbai,Goa,Chennai → Goa,22:11,10:27,12h 16m,2 stops,No info,5175
+IndiGo,07/08/2024,Bangalore,Goa,Delhi → Jaipur,21:39,05:40,8h 1m,non-stop,No info,7151
+SpiceJet,13/06/2024,Kolkata,Pune,Mumbai → Hyderabad,16:06,00:53,8h 47m,2 stops,Red-eye flight,4250
+Air India,24/09/2024,Mumbai,Goa,Chennai → Jaipur,21:12,03:37,6h 25m,1 stop,No info,4787
+Vistara,13/10/2024,Delhi,Hyderabad,Mumbai → Goa,13:58,18:36,5h 38m,3 stops,Red-eye flight,13019
+IndiGo,28/09/2024,Chennai,Cochin,Delhi → Hyderabad,01:08,12:54,11h 46m,2 stops,Business class,14568
+Air India,03/11/2024,Kolkata,Pune,Chennai → Jaipur,21:12,22:57,1h 45m,3 stops,Business class,6934
+Air India,28/01/2024,Mumbai,Jaipur,Chennai → Cochin,01:57,05:07,4h 10m,non-stop,Red-eye flight,4136
+GoAir,09/01/2024,Kolkata,Cochin,Bangalore → Jaipur,08:52,09:19,1h 27m,3 stops,In-flight meal included,5241
+SpiceJet,12/05/2024,Mumbai,Jaipur,Chennai → Cochin,02:03,10:46,8h 43m,2 stops,Business class,3639
+GoAir,23/10/2024,Kolkata,Pune,Mumbai → Hyderabad,16:12,02:32,10h 20m,3 stops,In-flight meal included,4974
+SpiceJet,20/12/2024,Bangalore,Pune,Kolkata → Pune,04:33,12:24,8h 51m,2 stops,No info,7658
+Vistara,05/09/2024,Mumbai,Pune,Bangalore → Goa,06:39,14:48,8h 9m,non-stop,In-flight meal included,11466
+IndiGo,09/05/2024,Chennai,Goa,Kolkata → Hyderabad,03:13,14:37,11h 24m,2 stops,In-flight meal included,2118
+Vistara,14/04/2024,Mumbai,Pune,Bangalore → Pune,09:49,18:33,9h 44m,3 stops,Business class,14315
+GoAir,24/10/2024,Bangalore,Hyderabad,Kolkata → Goa,07:55,15:33,8h 38m,non-stop,Change airports,5066
+Vistara,16/04/2024,Chennai,Goa,Bangalore → Pune,18:06,00:46,6h 40m,non-stop,No info,4585
+SpiceJet,01/01/2024,Bangalore,Hyderabad,Mumbai → Pune,04:53,16:29,12h 36m,1 stop,Red-eye flight,6461
+GoAir,21/05/2024,Bangalore,Hyderabad,Kolkata → Cochin,12:41,18:26,6h 45m,2 stops,No info,5890
+GoAir,06/07/2024,Kolkata,Hyderabad,Mumbai → Pune,03:50,12:21,9h 31m,1 stop,Change airports,13881
+GoAir,25/05/2024,Kolkata,Hyderabad,Delhi → Jaipur,13:05,17:03,4h 58m,2 stops,Change airports,4106
+Air India,12/08/2024,Chennai,Cochin,Delhi → Goa,12:00,16:50,4h 50m,non-stop,Change airports,13907
+Vistara,17/12/2024,Chennai,Hyderabad,Chennai → Goa,16:10,19:21,3h 11m,2 stops,Red-eye flight,7608
+GoAir,14/05/2024,Mumbai,Goa,Mumbai → Jaipur,23:54,07:51,8h 57m,3 stops,Change airports,7863
+SpiceJet,15/11/2024,Chennai,Pune,Mumbai → Cochin,05:31,17:07,12h 36m,non-stop,Business class,3483
+Vistara,22/06/2024,Delhi,Cochin,Chennai → Jaipur,19:30,04:43,9h 13m,3 stops,In-flight meal included,8360
+Air India,19/11/2024,Delhi,Cochin,Bangalore → Hyderabad,10:58,22:05,12h 7m,non-stop,Business class,6090
+Vistara,14/03/2024,Kolkata,Pune,Chennai → Cochin,17:05,21:50,4h 45m,1 stop,Business class,13867
+IndiGo,19/09/2024,Chennai,Hyderabad,Chennai → Hyderabad,20:06,07:46,11h 40m,3 stops,Red-eye flight,11548
+GoAir,15/07/2024,Bangalore,Goa,Bangalore → Jaipur,22:51,06:50,8h 59m,1 stop,Red-eye flight,8703
+SpiceJet,03/08/2024,Delhi,Cochin,Chennai → Goa,00:38,03:23,3h 45m,1 stop,Change airports,13778
+SpiceJet,15/07/2024,Mumbai,Hyderabad,Bangalore → Cochin,20:35,03:54,7h 19m,1 stop,In-flight meal included,13970
+SpiceJet,20/07/2024,Bangalore,Jaipur,Chennai → Hyderabad,19:45,07:06,12h 21m,1 stop,No info,9973
+SpiceJet,04/03/2024,Bangalore,Jaipur,Delhi → Cochin,08:14,12:51,4h 37m,1 stop,Red-eye flight,8872
+GoAir,04/12/2024,Mumbai,Goa,Bangalore → Hyderabad,09:53,17:14,8h 21m,1 stop,Business class,3232
+SpiceJet,01/11/2024,Kolkata,Cochin,Kolkata → Pune,11:45,16:39,5h 54m,2 stops,Change airports,9365
+SpiceJet,10/01/2024,Bangalore,Cochin,Kolkata → Goa,00:45,07:34,7h 49m,3 stops,Business class,2233
+GoAir,27/07/2024,Chennai,Hyderabad,Delhi → Goa,09:47,15:48,6h 1m,2 stops,In-flight meal included,2553
+Vistara,05/09/2024,Bangalore,Hyderabad,Kolkata → Hyderabad,07:42,08:04,1h 22m,2 stops,Change airports,7924
+IndiGo,07/12/2024,Mumbai,Pune,Chennai → Goa,22:35,10:11,12h 36m,1 stop,No info,10028
+Air India,08/04/2024,Chennai,Cochin,Chennai → Pune,00:48,06:15,6h 27m,3 stops,In-flight meal included,8480
+Air India,02/01/2024,Mumbai,Hyderabad,Delhi → Cochin,08:44,18:11,10h 27m,2 stops,Change airports,12191
+IndiGo,24/10/2024,Bangalore,Goa,Delhi → Goa,06:12,09:18,3h 6m,1 stop,In-flight meal included,13205
+Vistara,23/12/2024,Mumbai,Jaipur,Mumbai → Pune,10:44,12:54,2h 10m,1 stop,In-flight meal included,5663
+SpiceJet,19/09/2024,Chennai,Pune,Chennai → Pune,01:23,05:46,4h 23m,1 stop,Red-eye flight,4578
+Air India,20/11/2024,Delhi,Jaipur,Bangalore → Pune,17:44,02:17,9h 33m,1 stop,In-flight meal included,10734
+Air India,23/10/2024,Mumbai,Jaipur,Kolkata → Jaipur,17:59,05:14,12h 15m,2 stops,Change airports,9426
+GoAir,09/02/2024,Bangalore,Jaipur,Kolkata → Cochin,18:57,05:37,11h 40m,3 stops,No info,14614
+GoAir,26/12/2024,Bangalore,Goa,Delhi → Goa,16:22,01:37,9h 15m,2 stops,Business class,12053
+SpiceJet,09/02/2024,Kolkata,Goa,Bangalore → Pune,05:45,10:58,5h 13m,3 stops,Change airports,6776
+GoAir,02/05/2024,Kolkata,Pune,Delhi → Pune,19:15,07:39,12h 24m,3 stops,Red-eye flight,2382
+GoAir,19/11/2024,Kolkata,Hyderabad,Bangalore → Goa,23:15,00:06,1h 51m,3 stops,Red-eye flight,3864
+SpiceJet,05/07/2024,Delhi,Jaipur,Delhi → Hyderabad,18:45,04:43,10h 58m,1 stop,Business class,11620
+IndiGo,27/12/2024,Delhi,Goa,Mumbai → Goa,21:43,07:12,10h 29m,non-stop,No info,10444
+Air India,25/02/2024,Mumbai,Jaipur,Kolkata → Pune,11:57,20:04,9h 7m,3 stops,Change airports,6416
+Air India,24/02/2024,Delhi,Hyderabad,Bangalore → Goa,08:23,12:43,4h 20m,1 stop,Red-eye flight,6403
+SpiceJet,13/11/2024,Delhi,Goa,Mumbai → Jaipur,13:24,23:02,10h 38m,3 stops,Red-eye flight,7671
+IndiGo,02/09/2024,Bangalore,Hyderabad,Mumbai → Hyderabad,11:16,15:20,4h 4m,non-stop,No info,9133
+Air India,19/02/2024,Mumbai,Pune,Kolkata → Jaipur,09:52,19:30,10h 38m,3 stops,Change airports,12363
+IndiGo,04/01/2024,Delhi,Pune,Mumbai → Hyderabad,01:08,05:30,4h 22m,3 stops,Change airports,4402
+GoAir,20/12/2024,Mumbai,Pune,Delhi → Pune,20:03,22:38,2h 35m,non-stop,No info,12923
+GoAir,12/12/2024,Kolkata,Hyderabad,Bangalore → Pune,17:57,23:01,6h 4m,2 stops,Change airports,9088
+IndiGo,20/09/2024,Kolkata,Goa,Bangalore → Jaipur,22:27,10:39,12h 12m,1 stop,Red-eye flight,3283
+Vistara,22/12/2024,Chennai,Jaipur,Mumbai → Pune,08:20,14:04,6h 44m,non-stop,Red-eye flight,4395
+Air India,10/07/2024,Chennai,Hyderabad,Delhi → Cochin,06:50,13:47,7h 57m,1 stop,Red-eye flight,2572
+Vistara,27/12/2024,Chennai,Cochin,Kolkata → Goa,20:08,04:44,8h 36m,non-stop,No info,8536
+SpiceJet,27/03/2024,Bangalore,Hyderabad,Chennai → Pune,18:05,21:02,3h 57m,1 stop,In-flight meal included,6928
+IndiGo,08/01/2024,Kolkata,Pune,Kolkata → Jaipur,13:09,23:18,10h 9m,1 stop,No info,14082
+Vistara,25/12/2024,Chennai,Pune,Mumbai → Pune,06:35,14:16,8h 41m,non-stop,Business class,2862
+Air India,10/03/2024,Chennai,Pune,Kolkata → Jaipur,01:48,10:29,9h 41m,3 stops,Business class,10994
+GoAir,10/12/2024,Mumbai,Cochin,Chennai → Pune,20:16,07:33,11h 17m,3 stops,No info,7303
+Air India,20/09/2024,Delhi,Goa,Bangalore → Cochin,17:14,02:53,9h 39m,non-stop,In-flight meal included,8242
+GoAir,27/11/2024,Mumbai,Pune,Delhi → Goa,10:16,12:31,2h 15m,non-stop,No info,4139
+Air India,07/09/2024,Bangalore,Jaipur,Chennai → Pune,02:05,09:48,7h 43m,2 stops,No info,6676
+Air India,06/04/2024,Chennai,Goa,Bangalore → Hyderabad,20:37,00:04,4h 27m,1 stop,Change airports,8107
+GoAir,18/09/2024,Chennai,Pune,Kolkata → Cochin,14:54,00:06,10h 12m,1 stop,Business class,6109
+IndiGo,25/03/2024,Kolkata,Hyderabad,Delhi → Jaipur,11:26,12:09,1h 43m,1 stop,Red-eye flight,10001
+Vistara,26/10/2024,Mumbai,Cochin,Kolkata → Cochin,23:53,08:27,9h 34m,non-stop,Change airports,9267
+IndiGo,17/11/2024,Bangalore,Pune,Delhi → Cochin,00:59,07:42,7h 43m,1 stop,Business class,9343
+IndiGo,06/07/2024,Bangalore,Cochin,Delhi → Pune,03:21,08:02,5h 41m,non-stop,In-flight meal included,6771
+Air India,26/07/2024,Bangalore,Pune,Delhi → Goa,22:53,23:57,1h 4m,1 stop,No info,3966
+SpiceJet,26/04/2024,Kolkata,Cochin,Chennai → Jaipur,15:46,17:59,2h 13m,2 stops,Red-eye flight,9567
+GoAir,02/08/2024,Chennai,Jaipur,Mumbai → Goa,20:19,08:37,12h 18m,2 stops,Change airports,10299
+IndiGo,09/01/2024,Delhi,Goa,Mumbai → Goa,18:45,23:26,5h 41m,2 stops,No info,5941
+GoAir,11/11/2024,Chennai,Goa,Bangalore → Goa,19:42,01:07,6h 25m,2 stops,Business class,3925
+IndiGo,10/02/2024,Kolkata,Hyderabad,Bangalore → Hyderabad,23:47,02:02,3h 15m,non-stop,Red-eye flight,8435
+Vistara,25/08/2024,Delhi,Cochin,Bangalore → Hyderabad,16:23,03:40,11h 17m,non-stop,In-flight meal included,6251
+SpiceJet,21/12/2024,Delhi,Goa,Delhi → Pune,12:23,00:04,12h 41m,non-stop,No info,5430
+IndiGo,05/10/2024,Mumbai,Jaipur,Kolkata → Goa,03:54,10:07,7h 13m,2 stops,Red-eye flight,12828
+Vistara,23/05/2024,Delhi,Pune,Delhi → Hyderabad,03:17,06:20,3h 3m,3 stops,No info,11056
+Air India,10/07/2024,Mumbai,Jaipur,Delhi → Goa,22:03,09:10,11h 7m,1 stop,Business class,14580
+Air India,15/04/2024,Bangalore,Goa,Mumbai → Cochin,14:36,19:01,5h 25m,3 stops,No info,9711
+Air India,08/01/2024,Chennai,Pune,Bangalore → Hyderabad,15:25,21:35,6h 10m,2 stops,Business class,8543
+IndiGo,23/11/2024,Delhi,Goa,Delhi → Cochin,23:10,00:39,1h 29m,2 stops,In-flight meal included,7124
+GoAir,21/11/2024,Mumbai,Jaipur,Mumbai → Goa,12:59,15:01,3h 2m,3 stops,Business class,8651
+IndiGo,03/11/2024,Chennai,Goa,Kolkata → Hyderabad,08:32,19:00,11h 28m,3 stops,Change airports,13045
+SpiceJet,17/10/2024,Kolkata,Jaipur,Delhi → Hyderabad,21:20,07:27,10h 7m,2 stops,In-flight meal included,2363
+Vistara,23/08/2024,Kolkata,Goa,Chennai → Cochin,16:04,20:28,4h 24m,3 stops,Change airports,3705
+IndiGo,28/12/2024,Kolkata,Cochin,Chennai → Goa,05:07,15:32,10h 25m,1 stop,Red-eye flight,8493
+SpiceJet,07/09/2024,Chennai,Pune,Mumbai → Hyderabad,10:44,22:55,12h 11m,3 stops,No info,6930
+Air India,08/11/2024,Bangalore,Goa,Bangalore → Cochin,00:57,01:54,1h 57m,2 stops,Change airports,12588
+Vistara,03/03/2024,Mumbai,Hyderabad,Mumbai → Hyderabad,07:23,09:22,2h 59m,2 stops,In-flight meal included,3488
+Vistara,22/01/2024,Chennai,Hyderabad,Chennai → Hyderabad,05:16,16:19,11h 3m,1 stop,Change airports,10841
+GoAir,22/02/2024,Kolkata,Goa,Mumbai → Goa,16:03,19:39,3h 36m,3 stops,In-flight meal included,2692
+SpiceJet,15/05/2024,Chennai,Pune,Delhi → Jaipur,03:46,14:13,11h 27m,3 stops,Change airports,2055
+SpiceJet,02/07/2024,Bangalore,Pune,Chennai → Cochin,14:49,00:53,10h 4m,2 stops,Red-eye flight,10272
+Air India,01/04/2024,Mumbai,Jaipur,Chennai → Jaipur,17:37,03:05,10h 28m,non-stop,In-flight meal included,11644
+Air India,13/09/2024,Kolkata,Pune,Bangalore → Jaipur,00:22,04:48,4h 26m,3 stops,Red-eye flight,6194
+Air India,13/10/2024,Delhi,Cochin,Chennai → Jaipur,21:08,22:57,1h 49m,2 stops,In-flight meal included,8170
+GoAir,24/06/2024,Delhi,Cochin,Bangalore → Goa,21:43,04:08,7h 25m,1 stop,In-flight meal included,8359
+Air India,23/05/2024,Delhi,Pune,Kolkata → Jaipur,10:56,12:16,2h 20m,1 stop,No info,14680
+Air India,07/07/2024,Chennai,Pune,Bangalore → Hyderabad,07:43,14:09,7h 26m,1 stop,Change airports,5897
+Air India,18/08/2024,Delhi,Cochin,Chennai → Jaipur,16:36,20:40,4h 4m,1 stop,Red-eye flight,10089
+IndiGo,11/07/2024,Bangalore,Goa,Delhi → Jaipur,00:15,12:32,12h 17m,3 stops,Business class,2090
+Vistara,25/10/2024,Kolkata,Cochin,Mumbai → Cochin,02:38,05:42,3h 4m,3 stops,In-flight meal included,5913
+Vistara,25/01/2024,Chennai,Jaipur,Chennai → Cochin,14:39,22:53,8h 14m,3 stops,Business class,7047
+IndiGo,04/01/2024,Kolkata,Jaipur,Chennai → Pune,20:46,05:05,9h 19m,non-stop,Change airports,14513
+Air India,24/04/2024,Chennai,Goa,Delhi → Goa,03:40,08:39,5h 59m,non-stop,In-flight meal included,3139
+SpiceJet,28/11/2024,Mumbai,Cochin,Bangalore → Cochin,14:23,23:18,9h 55m,1 stop,Red-eye flight,14875
+Air India,14/08/2024,Kolkata,Goa,Kolkata → Goa,09:38,17:12,8h 34m,1 stop,No info,5913
+Vistara,01/02/2024,Delhi,Jaipur,Delhi → Jaipur,20:47,23:04,3h 17m,3 stops,No info,12528
+GoAir,10/09/2024,Chennai,Pune,Bangalore → Goa,23:53,00:55,1h 2m,3 stops,Red-eye flight,11217
+GoAir,15/08/2024,Mumbai,Pune,Bangalore → Pune,10:27,16:49,6h 22m,non-stop,Business class,2067
+GoAir,26/06/2024,Bangalore,Hyderabad,Chennai → Pune,01:13,02:36,1h 23m,non-stop,In-flight meal included,9054
+Air India,11/01/2024,Mumbai,Jaipur,Chennai → Hyderabad,00:45,01:52,1h 7m,3 stops,In-flight meal included,8580
+IndiGo,24/04/2024,Mumbai,Cochin,Delhi → Jaipur,16:39,18:47,2h 8m,3 stops,Red-eye flight,14026
+Air India,20/06/2024,Mumbai,Hyderabad,Mumbai → Hyderabad,04:20,09:11,5h 51m,2 stops,In-flight meal included,11703
+GoAir,14/02/2024,Chennai,Pune,Kolkata → Goa,19:04,22:19,3h 15m,3 stops,Change airports,8563
+GoAir,11/11/2024,Delhi,Pune,Chennai → Jaipur,15:51,03:02,12h 11m,2 stops,Red-eye flight,14527
+GoAir,25/12/2024,Chennai,Jaipur,Bangalore → Pune,08:07,18:10,10h 3m,3 stops,Business class,8917
+Air India,16/09/2024,Chennai,Goa,Chennai → Pune,20:52,06:57,10h 5m,non-stop,Change airports,12706
+GoAir,14/01/2024,Mumbai,Cochin,Mumbai → Jaipur,17:46,00:08,7h 22m,3 stops,Change airports,12485
+Air India,10/03/2024,Chennai,Pune,Chennai → Hyderabad,18:55,05:45,11h 50m,3 stops,In-flight meal included,4744
+Air India,12/06/2024,Bangalore,Pune,Delhi → Goa,03:27,12:31,9h 4m,non-stop,No info,13841
+IndiGo,27/03/2024,Chennai,Hyderabad,Delhi → Goa,12:19,00:05,12h 46m,2 stops,Business class,2632
+Air India,06/12/2024,Bangalore,Cochin,Mumbai → Hyderabad,20:30,21:48,1h 18m,3 stops,Business class,14989
+Air India,01/02/2024,Bangalore,Pune,Bangalore → Jaipur,15:42,21:52,6h 10m,2 stops,In-flight meal included,5715
+SpiceJet,21/03/2024,Kolkata,Pune,Mumbai → Cochin,23:41,01:08,2h 27m,non-stop,No info,4712
+Vistara,14/04/2024,Kolkata,Hyderabad,Chennai → Goa,18:50,02:50,8h 0m,2 stops,Change airports,10838
+GoAir,24/05/2024,Delhi,Jaipur,Kolkata → Cochin,01:02,06:38,5h 36m,3 stops,In-flight meal included,6110
+GoAir,19/09/2024,Delhi,Pune,Mumbai → Jaipur,01:53,10:04,9h 11m,2 stops,No info,4278
+Vistara,21/02/2024,Delhi,Cochin,Bangalore → Goa,21:13,02:46,5h 33m,non-stop,Change airports,5373
+SpiceJet,08/05/2024,Delhi,Cochin,Bangalore → Goa,22:26,06:20,8h 54m,1 stop,No info,8248
+Air India,20/02/2024,Bangalore,Hyderabad,Chennai → Jaipur,06:15,18:33,12h 18m,1 stop,Business class,4356
+IndiGo,23/07/2024,Kolkata,Pune,Chennai → Goa,08:31,16:07,8h 36m,2 stops,No info,3820
+GoAir,09/04/2024,Chennai,Goa,Chennai → Pune,03:43,09:04,6h 21m,2 stops,Red-eye flight,14856
+SpiceJet,05/06/2024,Kolkata,Pune,Kolkata → Goa,13:34,18:00,5h 26m,1 stop,No info,14489
+SpiceJet,09/09/2024,Mumbai,Jaipur,Mumbai → Jaipur,03:00,13:27,10h 27m,1 stop,Change airports,2641
+IndiGo,18/11/2024,Mumbai,Cochin,Chennai → Pune,01:17,05:25,4h 8m,non-stop,No info,6318
+GoAir,08/07/2024,Chennai,Goa,Delhi → Hyderabad,02:29,07:15,5h 46m,2 stops,Change airports,7942
+Air India,10/09/2024,Bangalore,Cochin,Bangalore → Jaipur,01:26,10:13,9h 47m,3 stops,In-flight meal included,11356
+Air India,06/01/2024,Chennai,Cochin,Kolkata → Hyderabad,06:37,07:23,1h 46m,2 stops,No info,8011
+Vistara,01/08/2024,Bangalore,Hyderabad,Bangalore → Hyderabad,03:01,15:28,12h 27m,non-stop,Business class,5827
+Vistara,09/01/2024,Mumbai,Jaipur,Kolkata → Pune,02:38,14:20,12h 42m,2 stops,Change airports,8937
+SpiceJet,07/09/2024,Bangalore,Cochin,Chennai → Pune,10:47,19:15,9h 28m,2 stops,Red-eye flight,6430
+SpiceJet,28/06/2024,Mumbai,Pune,Delhi → Hyderabad,14:24,02:29,12h 5m,non-stop,No info,2540
+Air India,05/01/2024,Mumbai,Pune,Mumbai → Goa,12:47,23:03,11h 16m,3 stops,Change airports,14824
+Vistara,04/11/2024,Chennai,Pune,Delhi → Hyderabad,13:31,23:12,10h 41m,2 stops,In-flight meal included,12797
+Vistara,22/07/2024,Chennai,Cochin,Kolkata → Jaipur,20:04,05:53,9h 49m,1 stop,Change airports,11614
+IndiGo,16/07/2024,Chennai,Pune,Kolkata → Hyderabad,16:01,19:25,3h 24m,2 stops,Red-eye flight,7922
+SpiceJet,12/09/2024,Bangalore,Cochin,Mumbai → Jaipur,15:56,18:02,3h 6m,3 stops,Red-eye flight,2601
+Air India,06/08/2024,Chennai,Hyderabad,Kolkata → Jaipur,04:45,05:54,1h 9m,non-stop,Red-eye flight,6333
+GoAir,15/03/2024,Bangalore,Hyderabad,Mumbai → Hyderabad,22:13,05:20,7h 7m,1 stop,In-flight meal included,12853
+SpiceJet,12/06/2024,Kolkata,Hyderabad,Chennai → Goa,11:48,20:41,9h 53m,1 stop,In-flight meal included,12087
+SpiceJet,28/10/2024,Bangalore,Cochin,Delhi → Goa,18:22,23:46,5h 24m,2 stops,Business class,11578
+IndiGo,15/06/2024,Kolkata,Goa,Delhi → Cochin,12:30,18:38,6h 8m,2 stops,Red-eye flight,13952
+IndiGo,08/08/2024,Chennai,Pune,Bangalore → Pune,16:18,21:04,5h 46m,2 stops,Change airports,7146
+Vistara,15/07/2024,Chennai,Cochin,Kolkata → Jaipur,20:59,07:38,11h 39m,1 stop,In-flight meal included,13524
+GoAir,02/02/2024,Bangalore,Pune,Kolkata → Pune,07:01,14:44,7h 43m,1 stop,No info,3134
+Vistara,10/05/2024,Bangalore,Goa,Delhi → Hyderabad,09:42,12:32,3h 50m,1 stop,Business class,13187
+GoAir,05/06/2024,Kolkata,Pune,Chennai → Goa,21:04,22:38,1h 34m,2 stops,No info,9458
+Air India,07/01/2024,Bangalore,Pune,Kolkata → Goa,21:26,02:29,5h 3m,1 stop,Business class,4046
+SpiceJet,15/03/2024,Delhi,Jaipur,Chennai → Hyderabad,03:10,07:23,4h 13m,2 stops,Business class,8185
+SpiceJet,11/03/2024,Delhi,Goa,Kolkata → Hyderabad,20:03,00:17,4h 14m,2 stops,Business class,12721
+IndiGo,10/03/2024,Delhi,Cochin,Chennai → Goa,13:47,20:54,7h 7m,2 stops,In-flight meal included,2712
+SpiceJet,28/04/2024,Kolkata,Cochin,Delhi → Goa,21:44,03:40,6h 56m,3 stops,Business class,4605
+SpiceJet,17/08/2024,Mumbai,Cochin,Chennai → Pune,13:29,17:03,4h 34m,3 stops,In-flight meal included,12260
+Vistara,08/11/2024,Delhi,Hyderabad,Kolkata → Pune,01:46,09:16,8h 30m,2 stops,Red-eye flight,8833
+SpiceJet,17/07/2024,Mumbai,Jaipur,Chennai → Jaipur,09:30,12:20,3h 50m,non-stop,No info,8274
+Air India,11/02/2024,Mumbai,Goa,Mumbai → Pune,07:20,18:05,11h 45m,3 stops,Red-eye flight,4430
+IndiGo,12/12/2024,Mumbai,Hyderabad,Delhi → Jaipur,16:25,01:52,9h 27m,non-stop,Red-eye flight,4486
+Vistara,05/02/2024,Mumbai,Cochin,Delhi → Cochin,20:03,06:23,10h 20m,3 stops,No info,12017
+SpiceJet,24/12/2024,Delhi,Jaipur,Bangalore → Pune,17:07,18:01,1h 54m,2 stops,Business class,14266
+IndiGo,09/03/2024,Kolkata,Cochin,Bangalore → Jaipur,01:03,12:33,11h 30m,3 stops,Business class,13456
+Air India,18/07/2024,Bangalore,Pune,Mumbai → Pune,16:18,19:38,3h 20m,2 stops,No info,13412
+GoAir,22/03/2024,Delhi,Goa,Mumbai → Pune,06:45,13:28,7h 43m,2 stops,In-flight meal included,5377
+Air India,09/02/2024,Kolkata,Jaipur,Mumbai → Pune,01:53,12:48,11h 55m,2 stops,Red-eye flight,14537
+GoAir,10/05/2024,Mumbai,Pune,Mumbai → Hyderabad,03:46,15:08,12h 22m,non-stop,No info,3148
+GoAir,11/07/2024,Kolkata,Hyderabad,Kolkata → Jaipur,11:11,22:43,11h 32m,1 stop,Business class,5086
+GoAir,06/03/2024,Bangalore,Hyderabad,Bangalore → Cochin,00:55,05:08,5h 13m,1 stop,Red-eye flight,13684
+GoAir,08/06/2024,Mumbai,Hyderabad,Chennai → Pune,11:18,23:36,12h 18m,1 stop,Change airports,11745
+Vistara,18/03/2024,Mumbai,Cochin,Mumbai → Pune,18:07,20:53,2h 46m,non-stop,Change airports,13016
+GoAir,23/08/2024,Bangalore,Pune,Bangalore → Cochin,10:36,22:42,12h 6m,3 stops,Red-eye flight,2593
+Vistara,04/12/2024,Delhi,Goa,Kolkata → Goa,00:57,10:56,10h 59m,non-stop,Red-eye flight,3828
+Vistara,22/04/2024,Delhi,Jaipur,Kolkata → Hyderabad,01:43,06:36,5h 53m,2 stops,Change airports,2049
+Vistara,06/08/2024,Chennai,Hyderabad,Bangalore → Pune,15:19,21:01,6h 42m,3 stops,Business class,6623
+GoAir,02/01/2024,Chennai,Hyderabad,Kolkata → Pune,05:31,09:12,4h 41m,3 stops,In-flight meal included,8095
+IndiGo,23/01/2024,Chennai,Jaipur,Delhi → Goa,18:06,23:27,5h 21m,3 stops,Red-eye flight,7675
+GoAir,15/10/2024,Kolkata,Goa,Mumbai → Goa,23:26,05:33,6h 7m,1 stop,Business class,12006
+Vistara,13/07/2024,Chennai,Hyderabad,Kolkata → Hyderabad,11:45,20:39,9h 54m,1 stop,In-flight meal included,13486
+SpiceJet,03/07/2024,Chennai,Pune,Delhi → Hyderabad,12:13,15:03,3h 50m,1 stop,Change airports,12217
+Vistara,25/02/2024,Kolkata,Cochin,Mumbai → Hyderabad,13:21,01:40,12h 19m,1 stop,Change airports,6321
+Vistara,09/05/2024,Mumbai,Goa,Chennai → Goa,04:11,11:10,7h 59m,3 stops,Change airports,11832
+GoAir,19/04/2024,Bangalore,Pune,Kolkata → Goa,04:05,15:59,11h 54m,1 stop,Change airports,12515
+SpiceJet,15/08/2024,Bangalore,Hyderabad,Bangalore → Pune,13:56,23:59,10h 3m,3 stops,Business class,5324
+Vistara,25/11/2024,Bangalore,Hyderabad,Bangalore → Cochin,21:41,02:49,5h 8m,1 stop,Red-eye flight,3776
+SpiceJet,26/03/2024,Bangalore,Cochin,Mumbai → Goa,02:30,06:10,4h 40m,1 stop,Change airports,4288
+Air India,16/05/2024,Delhi,Jaipur,Chennai → Goa,14:13,17:07,3h 54m,1 stop,Change airports,5827
+Air India,01/03/2024,Kolkata,Pune,Delhi → Jaipur,20:37,04:48,8h 11m,3 stops,In-flight meal included,11480
+Vistara,02/05/2024,Kolkata,Cochin,Mumbai → Goa,19:47,03:00,8h 13m,2 stops,Red-eye flight,6122
+Air India,06/05/2024,Mumbai,Cochin,Chennai → Hyderabad,18:16,22:48,4h 32m,2 stops,Change airports,14833
+Vistara,02/05/2024,Mumbai,Hyderabad,Bangalore → Pune,14:02,00:20,10h 18m,non-stop,No info,12871
+Air India,24/04/2024,Delhi,Goa,Chennai → Pune,20:05,01:36,5h 31m,non-stop,Business class,4348
+GoAir,10/10/2024,Delhi,Pune,Bangalore → Hyderabad,08:15,09:37,1h 22m,non-stop,Business class,11853
+SpiceJet,08/10/2024,Kolkata,Pune,Mumbai → Hyderabad,20:32,22:52,2h 20m,1 stop,Business class,14309
+SpiceJet,08/01/2024,Delhi,Hyderabad,Chennai → Jaipur,08:56,15:31,7h 35m,non-stop,No info,7056
+IndiGo,18/09/2024,Chennai,Hyderabad,Delhi → Hyderabad,22:09,03:11,5h 2m,2 stops,Change airports,12685
+IndiGo,09/09/2024,Chennai,Jaipur,Kolkata → Hyderabad,13:27,14:06,1h 39m,3 stops,Business class,2138
+SpiceJet,24/09/2024,Chennai,Goa,Bangalore → Jaipur,10:43,12:04,2h 21m,non-stop,Red-eye flight,3668
+SpiceJet,04/11/2024,Kolkata,Goa,Delhi → Pune,14:43,23:41,9h 58m,non-stop,In-flight meal included,13865
+SpiceJet,15/12/2024,Chennai,Cochin,Kolkata → Hyderabad,08:15,13:43,5h 28m,1 stop,No info,2530
+GoAir,25/11/2024,Mumbai,Goa,Chennai → Jaipur,18:11,01:36,7h 25m,1 stop,Business class,14388
+Vistara,04/10/2024,Chennai,Cochin,Bangalore → Pune,19:11,23:34,4h 23m,non-stop,Red-eye flight,9263
+SpiceJet,10/03/2024,Chennai,Pune,Mumbai → Jaipur,10:26,11:23,1h 57m,1 stop,No info,13216
+SpiceJet,03/06/2024,Chennai,Cochin,Delhi → Hyderabad,13:50,18:53,5h 3m,2 stops,Business class,9207
+SpiceJet,09/02/2024,Chennai,Goa,Delhi → Cochin,22:19,03:46,5h 27m,non-stop,Red-eye flight,11692
+IndiGo,23/07/2024,Chennai,Cochin,Kolkata → Pune,00:16,09:25,9h 9m,2 stops,Business class,14296
+GoAir,12/06/2024,Kolkata,Pune,Bangalore → Hyderabad,23:14,10:49,11h 35m,2 stops,Red-eye flight,12927
+Vistara,26/11/2024,Bangalore,Cochin,Chennai → Goa,05:29,13:19,8h 50m,1 stop,Business class,4493
+GoAir,21/04/2024,Kolkata,Goa,Chennai → Cochin,19:58,23:55,4h 57m,2 stops,Red-eye flight,4317
+SpiceJet,06/09/2024,Chennai,Hyderabad,Kolkata → Cochin,23:03,04:26,5h 23m,1 stop,Change airports,13831
+GoAir,14/12/2024,Mumbai,Goa,Kolkata → Goa,16:43,02:14,10h 31m,non-stop,In-flight meal included,14389
+GoAir,09/05/2024,Bangalore,Hyderabad,Delhi → Pune,09:12,18:59,9h 47m,non-stop,Business class,10236
+GoAir,07/09/2024,Bangalore,Pune,Mumbai → Pune,10:24,21:13,11h 49m,non-stop,In-flight meal included,9735
+SpiceJet,15/03/2024,Kolkata,Pune,Mumbai → Hyderabad,02:53,13:54,11h 1m,non-stop,In-flight meal included,9653
+Air India,18/10/2024,Mumbai,Cochin,Mumbai → Jaipur,04:55,14:31,10h 36m,1 stop,No info,13576
+GoAir,25/03/2024,Mumbai,Hyderabad,Delhi → Hyderabad,14:11,00:58,10h 47m,1 stop,Change airports,11968
+Vistara,12/03/2024,Chennai,Hyderabad,Chennai → Cochin,07:22,08:52,1h 30m,2 stops,In-flight meal included,14111
+SpiceJet,25/07/2024,Kolkata,Pune,Chennai → Goa,19:17,05:25,10h 8m,non-stop,Red-eye flight,6816
+IndiGo,07/04/2024,Delhi,Hyderabad,Mumbai → Pune,02:54,09:30,7h 36m,3 stops,No info,7837
+Vistara,27/01/2024,Mumbai,Goa,Mumbai → Pune,19:05,21:47,2h 42m,non-stop,Business class,10043
+GoAir,10/02/2024,Delhi,Jaipur,Mumbai → Goa,09:07,10:04,1h 57m,2 stops,Business class,2806
+SpiceJet,15/10/2024,Delhi,Hyderabad,Mumbai → Jaipur,04:07,11:23,7h 16m,2 stops,Red-eye flight,2552
+Air India,19/07/2024,Chennai,Cochin,Kolkata → Pune,03:32,07:52,4h 20m,non-stop,Business class,4859
+Vistara,02/06/2024,Bangalore,Goa,Chennai → Hyderabad,09:46,11:10,2h 24m,1 stop,Business class,5348
+Vistara,14/04/2024,Bangalore,Jaipur,Bangalore → Pune,13:48,18:21,5h 33m,non-stop,In-flight meal included,6621
+Vistara,12/12/2024,Delhi,Goa,Kolkata → Jaipur,11:34,23:37,12h 3m,2 stops,Red-eye flight,12724
+SpiceJet,24/12/2024,Delhi,Goa,Kolkata → Pune,16:31,03:44,11h 13m,1 stop,Change airports,6037
+SpiceJet,28/01/2024,Kolkata,Cochin,Delhi → Jaipur,08:03,17:29,9h 26m,1 stop,Business class,13846
+GoAir,13/11/2024,Delhi,Hyderabad,Delhi → Pune,01:43,13:46,12h 3m,3 stops,No info,13110
+IndiGo,14/06/2024,Delhi,Jaipur,Mumbai → Hyderabad,01:16,12:41,11h 25m,1 stop,No info,2945
+GoAir,13/09/2024,Kolkata,Goa,Bangalore → Cochin,11:47,22:59,11h 12m,2 stops,Change airports,12164
+IndiGo,05/11/2024,Kolkata,Hyderabad,Delhi → Goa,18:05,03:47,9h 42m,1 stop,Red-eye flight,8951
+IndiGo,27/03/2024,Bangalore,Jaipur,Kolkata → Pune,02:22,12:36,10h 14m,1 stop,Red-eye flight,8678
+SpiceJet,08/12/2024,Kolkata,Cochin,Chennai → Hyderabad,10:17,21:00,11h 43m,3 stops,No info,14495
+IndiGo,21/11/2024,Delhi,Goa,Bangalore → Hyderabad,09:37,20:46,11h 9m,3 stops,No info,13633
+Air India,01/06/2024,Kolkata,Goa,Delhi → Cochin,05:19,10:55,5h 36m,2 stops,Red-eye flight,13307
+GoAir,08/06/2024,Bangalore,Jaipur,Kolkata → Hyderabad,13:14,23:56,10h 42m,3 stops,No info,8798
+Vistara,26/09/2024,Bangalore,Pune,Kolkata → Jaipur,03:30,15:11,12h 41m,3 stops,Red-eye flight,14890
+Air India,10/09/2024,Mumbai,Goa,Bangalore → Goa,02:41,03:17,1h 36m,non-stop,No info,14846
+Air India,04/11/2024,Mumbai,Pune,Kolkata → Jaipur,01:10,02:18,1h 8m,1 stop,In-flight meal included,11929
+Vistara,16/06/2024,Delhi,Cochin,Chennai → Goa,14:21,21:46,7h 25m,1 stop,Red-eye flight,12649
+SpiceJet,08/12/2024,Kolkata,Goa,Mumbai → Cochin,04:54,16:23,12h 29m,1 stop,Red-eye flight,4360
+IndiGo,16/10/2024,Delhi,Cochin,Bangalore → Goa,12:33,18:50,6h 17m,2 stops,In-flight meal included,6352
+SpiceJet,10/06/2024,Delhi,Hyderabad,Kolkata → Pune,10:25,19:15,9h 50m,2 stops,Change airports,3178
+GoAir,04/11/2024,Mumbai,Pune,Bangalore → Pune,02:53,08:43,6h 50m,1 stop,Business class,2363
+GoAir,12/06/2024,Bangalore,Jaipur,Delhi → Jaipur,07:45,11:25,4h 40m,3 stops,No info,9532
+Vistara,14/10/2024,Delhi,Hyderabad,Kolkata → Pune,03:28,08:26,5h 58m,3 stops,Red-eye flight,4936
+Vistara,21/05/2024,Bangalore,Cochin,Kolkata → Pune,22:08,08:39,10h 31m,3 stops,Change airports,13006
+Vistara,25/11/2024,Delhi,Goa,Mumbai → Hyderabad,16:47,18:08,2h 21m,2 stops,Red-eye flight,8519
+IndiGo,08/06/2024,Mumbai,Jaipur,Delhi → Goa,03:15,10:46,7h 31m,3 stops,Change airports,11289
+SpiceJet,07/11/2024,Delhi,Pune,Kolkata → Cochin,18:36,06:25,12h 49m,2 stops,In-flight meal included,6641
+GoAir,26/02/2024,Kolkata,Hyderabad,Delhi → Hyderabad,12:54,19:58,7h 4m,non-stop,Business class,2867
+SpiceJet,21/03/2024,Bangalore,Hyderabad,Bangalore → Cochin,01:14,10:16,9h 2m,1 stop,In-flight meal included,10561
+GoAir,01/08/2024,Bangalore,Jaipur,Kolkata → Jaipur,08:13,18:33,10h 20m,3 stops,Red-eye flight,9505
+Vistara,21/02/2024,Kolkata,Cochin,Delhi → Hyderabad,10:04,16:20,6h 16m,non-stop,Red-eye flight,3333
+GoAir,24/06/2024,Kolkata,Jaipur,Delhi → Pune,00:14,12:40,12h 26m,non-stop,Change airports,6236
+GoAir,04/08/2024,Mumbai,Cochin,Chennai → Pune,21:41,00:50,3h 9m,3 stops,In-flight meal included,12154
+Air India,24/12/2024,Delhi,Pune,Chennai → Jaipur,05:22,13:48,8h 26m,1 stop,Red-eye flight,13869
+GoAir,06/08/2024,Delhi,Pune,Kolkata → Pune,18:21,03:08,9h 47m,3 stops,In-flight meal included,5073
+Air India,27/02/2024,Kolkata,Cochin,Delhi → Pune,23:35,02:19,3h 44m,non-stop,In-flight meal included,9818
+Vistara,22/05/2024,Chennai,Jaipur,Chennai → Hyderabad,11:53,21:23,10h 30m,1 stop,In-flight meal included,12985
+GoAir,11/07/2024,Mumbai,Jaipur,Mumbai → Jaipur,05:48,14:18,9h 30m,1 stop,Change airports,8705
+Air India,05/03/2024,Mumbai,Jaipur,Bangalore → Goa,02:14,07:05,5h 51m,3 stops,In-flight meal included,10330
+GoAir,24/01/2024,Chennai,Cochin,Delhi → Goa,19:53,03:13,8h 20m,3 stops,Change airports,11792
+Air India,20/11/2024,Delhi,Goa,Bangalore → Goa,02:51,10:57,8h 6m,non-stop,Red-eye flight,11553
+SpiceJet,12/11/2024,Kolkata,Cochin,Delhi → Pune,11:23,23:44,12h 21m,non-stop,Red-eye flight,8369
+Vistara,14/02/2024,Chennai,Cochin,Mumbai → Cochin,04:32,11:37,7h 5m,2 stops,Red-eye flight,7966
+SpiceJet,08/08/2024,Bangalore,Hyderabad,Kolkata → Jaipur,10:27,15:34,5h 7m,non-stop,No info,4928
+SpiceJet,07/02/2024,Kolkata,Goa,Kolkata → Hyderabad,01:31,13:15,12h 44m,2 stops,No info,7723
+Vistara,22/01/2024,Bangalore,Pune,Mumbai → Jaipur,18:40,03:27,9h 47m,1 stop,In-flight meal included,6684
+Air India,27/07/2024,Chennai,Cochin,Kolkata → Pune,17:59,00:01,7h 2m,2 stops,No info,13282
+SpiceJet,13/05/2024,Mumbai,Pune,Mumbai → Hyderabad,19:38,02:47,7h 9m,2 stops,In-flight meal included,12327
+GoAir,20/11/2024,Chennai,Pune,Kolkata → Goa,14:34,19:14,5h 40m,2 stops,No info,8541
+IndiGo,16/12/2024,Chennai,Pune,Delhi → Pune,06:17,13:12,7h 55m,non-stop,Change airports,2826
+Air India,02/12/2024,Kolkata,Hyderabad,Kolkata → Cochin,11:03,21:00,10h 57m,non-stop,In-flight meal included,12915
+SpiceJet,15/08/2024,Delhi,Goa,Bangalore → Cochin,23:06,01:17,2h 11m,1 stop,No info,10626
+Air India,09/11/2024,Chennai,Pune,Chennai → Pune,11:45,12:46,1h 1m,2 stops,Red-eye flight,6165
+SpiceJet,05/09/2024,Delhi,Hyderabad,Chennai → Cochin,18:41,22:40,4h 59m,2 stops,Business class,8420
+SpiceJet,21/12/2024,Mumbai,Goa,Bangalore → Goa,22:25,23:20,1h 55m,1 stop,Change airports,5976
+GoAir,24/08/2024,Delhi,Pune,Delhi → Pune,16:48,18:05,2h 17m,1 stop,Change airports,13937
+Air India,04/12/2024,Kolkata,Jaipur,Kolkata → Goa,17:22,22:40,5h 18m,non-stop,In-flight meal included,6375
+IndiGo,03/11/2024,Mumbai,Hyderabad,Delhi → Cochin,17:46,22:24,5h 38m,2 stops,In-flight meal included,14283
+Vistara,16/12/2024,Chennai,Jaipur,Bangalore → Hyderabad,07:24,15:53,8h 29m,non-stop,Change airports,7823
+IndiGo,17/06/2024,Kolkata,Pune,Bangalore → Cochin,11:45,18:27,7h 42m,1 stop,No info,10337
+Vistara,27/08/2024,Bangalore,Pune,Bangalore → Goa,03:57,10:44,7h 47m,2 stops,In-flight meal included,7173
+IndiGo,01/09/2024,Bangalore,Goa,Kolkata → Hyderabad,20:28,03:39,7h 11m,3 stops,Change airports,7022
+IndiGo,21/05/2024,Delhi,Jaipur,Mumbai → Pune,02:43,05:18,3h 35m,non-stop,Change airports,14950
+Vistara,16/11/2024,Chennai,Hyderabad,Mumbai → Cochin,17:58,21:17,4h 19m,non-stop,No info,5844
+Vistara,20/01/2024,Mumbai,Goa,Delhi → Goa,05:42,15:38,10h 56m,non-stop,Red-eye flight,13681
+SpiceJet,02/03/2024,Kolkata,Cochin,Kolkata → Pune,18:49,20:19,2h 30m,1 stop,No info,2520
+Vistara,02/02/2024,Delhi,Goa,Chennai → Hyderabad,17:08,01:08,8h 0m,non-stop,In-flight meal included,3652
+SpiceJet,23/12/2024,Chennai,Cochin,Kolkata → Goa,00:54,04:03,4h 9m,2 stops,No info,6235
+SpiceJet,06/06/2024,Chennai,Cochin,Delhi → Jaipur,10:19,20:14,10h 55m,non-stop,No info,3608
+IndiGo,28/11/2024,Mumbai,Goa,Kolkata → Cochin,01:15,10:02,9h 47m,1 stop,Red-eye flight,14273
+IndiGo,04/05/2024,Delhi,Goa,Delhi → Pune,19:44,06:14,11h 30m,non-stop,Change airports,9884
+GoAir,24/12/2024,Chennai,Goa,Delhi → Goa,05:45,11:56,6h 11m,2 stops,In-flight meal included,2481
+IndiGo,26/03/2024,Mumbai,Pune,Delhi → Hyderabad,11:58,23:19,12h 21m,3 stops,Red-eye flight,9579
+Vistara,18/01/2024,Chennai,Pune,Bangalore → Pune,18:31,19:41,1h 10m,3 stops,Change airports,11632
+Vistara,28/01/2024,Delhi,Hyderabad,Mumbai → Goa,17:49,01:28,8h 39m,3 stops,Red-eye flight,9147
+GoAir,07/08/2024,Mumbai,Goa,Delhi → Jaipur,17:01,03:52,10h 51m,2 stops,In-flight meal included,13310
+GoAir,18/01/2024,Delhi,Goa,Chennai → Jaipur,07:03,13:09,6h 6m,2 stops,Change airports,5427
+Air India,21/07/2024,Delhi,Hyderabad,Bangalore → Pune,05:53,06:16,1h 23m,2 stops,Change airports,4611
+SpiceJet,02/12/2024,Chennai,Cochin,Delhi → Hyderabad,02:22,11:15,9h 53m,1 stop,In-flight meal included,7810
+IndiGo,17/11/2024,Bangalore,Cochin,Bangalore → Pune,20:45,22:01,2h 16m,2 stops,Change airports,11889
+Air India,28/05/2024,Mumbai,Jaipur,Chennai → Pune,22:59,06:18,8h 19m,3 stops,No info,3523
+IndiGo,24/11/2024,Kolkata,Goa,Chennai → Jaipur,16:10,22:06,6h 56m,3 stops,No info,3001
+Air India,27/05/2024,Chennai,Goa,Kolkata → Goa,00:55,02:33,2h 38m,3 stops,Business class,11787
+IndiGo,01/10/2024,Kolkata,Cochin,Bangalore → Hyderabad,20:03,21:55,1h 52m,non-stop,No info,3703
+SpiceJet,27/01/2024,Kolkata,Jaipur,Bangalore → Goa,02:15,11:51,9h 36m,1 stop,Red-eye flight,14907
+IndiGo,08/08/2024,Delhi,Cochin,Kolkata → Pune,02:40,04:46,2h 6m,2 stops,No info,11566
+Air India,27/03/2024,Delhi,Jaipur,Delhi → Cochin,11:31,16:07,5h 36m,1 stop,No info,8763
+IndiGo,20/10/2024,Kolkata,Jaipur,Chennai → Jaipur,23:38,06:47,7h 9m,3 stops,No info,9886
+Vistara,21/03/2024,Bangalore,Goa,Kolkata → Pune,15:26,03:34,12h 8m,1 stop,Business class,12725
+Air India,23/01/2024,Mumbai,Hyderabad,Mumbai → Jaipur,11:30,20:09,9h 39m,2 stops,Change airports,14217
+SpiceJet,13/09/2024,Bangalore,Cochin,Delhi → Hyderabad,06:18,13:32,7h 14m,1 stop,In-flight meal included,13227
+GoAir,21/01/2024,Mumbai,Jaipur,Chennai → Pune,10:03,11:54,1h 51m,non-stop,Change airports,4190
+GoAir,15/11/2024,Chennai,Cochin,Bangalore → Hyderabad,09:37,16:03,7h 26m,2 stops,Red-eye flight,12963
+Air India,17/05/2024,Bangalore,Hyderabad,Mumbai → Cochin,20:21,02:53,6h 32m,2 stops,Change airports,13171
+IndiGo,22/05/2024,Kolkata,Jaipur,Delhi → Jaipur,00:17,06:09,6h 52m,3 stops,Business class,3656
+GoAir,15/10/2024,Bangalore,Cochin,Mumbai → Hyderabad,17:31,20:54,3h 23m,3 stops,No info,13871
+GoAir,26/08/2024,Delhi,Hyderabad,Kolkata → Pune,22:46,00:04,2h 18m,non-stop,In-flight meal included,5107
+Air India,25/04/2024,Kolkata,Cochin,Kolkata → Jaipur,14:12,15:38,1h 26m,3 stops,Business class,14587
+Air India,02/09/2024,Delhi,Jaipur,Kolkata → Jaipur,10:48,13:29,3h 41m,1 stop,Business class,9190
+GoAir,20/03/2024,Delhi,Cochin,Kolkata → Jaipur,12:36,22:32,10h 56m,1 stop,Red-eye flight,4592
+GoAir,10/01/2024,Bangalore,Cochin,Chennai → Cochin,18:22,00:28,6h 6m,1 stop,Red-eye flight,2994
+Air India,26/11/2024,Chennai,Goa,Bangalore → Cochin,07:02,18:53,11h 51m,3 stops,No info,7289
+SpiceJet,18/08/2024,Kolkata,Cochin,Kolkata → Cochin,07:42,09:45,2h 3m,3 stops,No info,5236
+SpiceJet,12/03/2024,Bangalore,Jaipur,Delhi → Jaipur,15:03,16:59,1h 56m,non-stop,Change airports,12836
+Air India,07/08/2024,Kolkata,Hyderabad,Bangalore → Goa,06:28,09:19,3h 51m,3 stops,Change airports,4147
+Vistara,08/09/2024,Mumbai,Cochin,Delhi → Hyderabad,19:38,03:27,8h 49m,2 stops,Change airports,11606
+Air India,15/04/2024,Mumbai,Pune,Bangalore → Jaipur,10:31,20:43,10h 12m,1 stop,Red-eye flight,2439
+Vistara,17/02/2024,Delhi,Hyderabad,Bangalore → Hyderabad,13:35,19:18,6h 43m,2 stops,Red-eye flight,10958
+Vistara,24/03/2024,Mumbai,Cochin,Mumbai → Pune,19:12,04:14,9h 2m,2 stops,Business class,11371
+Vistara,03/11/2024,Chennai,Jaipur,Delhi → Hyderabad,20:15,23:33,3h 18m,2 stops,Business class,3738
+Air India,07/12/2024,Chennai,Goa,Chennai → Goa,09:51,11:50,2h 59m,non-stop,Red-eye flight,7630
+Vistara,19/08/2024,Delhi,Goa,Chennai → Cochin,16:28,03:33,11h 5m,non-stop,Business class,6448
+SpiceJet,12/11/2024,Kolkata,Goa,Chennai → Pune,13:41,01:36,12h 55m,3 stops,Red-eye flight,8592
+SpiceJet,06/01/2024,Mumbai,Cochin,Bangalore → Hyderabad,14:14,23:08,9h 54m,3 stops,Business class,3286
+GoAir,03/12/2024,Bangalore,Pune,Delhi → Hyderabad,00:30,09:30,9h 0m,3 stops,No info,6333
+Vistara,28/12/2024,Kolkata,Goa,Kolkata → Cochin,20:35,22:38,2h 3m,2 stops,Red-eye flight,8021
+SpiceJet,19/08/2024,Bangalore,Jaipur,Kolkata → Cochin,01:06,07:32,6h 26m,1 stop,No info,2635
+Vistara,23/02/2024,Mumbai,Pune,Mumbai → Goa,01:07,04:30,3h 23m,1 stop,Change airports,14056
+Air India,01/06/2024,Delhi,Cochin,Delhi → Goa,01:48,09:17,8h 29m,2 stops,No info,10309
+Vistara,24/08/2024,Mumbai,Jaipur,Delhi → Cochin,17:43,19:11,2h 28m,1 stop,No info,4371
+Air India,19/12/2024,Mumbai,Goa,Kolkata → Cochin,23:35,11:14,12h 39m,1 stop,No info,14676
+IndiGo,10/01/2024,Mumbai,Cochin,Bangalore → Pune,09:18,12:25,3h 7m,2 stops,Change airports,6286
+SpiceJet,25/06/2024,Delhi,Goa,Kolkata → Goa,05:15,12:53,7h 38m,2 stops,Red-eye flight,5688
+IndiGo,20/11/2024,Mumbai,Goa,Bangalore → Hyderabad,01:10,12:20,11h 10m,1 stop,Business class,14163
+SpiceJet,01/11/2024,Delhi,Pune,Mumbai → Pune,18:45,02:24,8h 39m,2 stops,Red-eye flight,3784
+GoAir,04/01/2024,Chennai,Hyderabad,Delhi → Goa,15:42,17:51,2h 9m,3 stops,Business class,10900
+Air India,01/11/2024,Mumbai,Cochin,Chennai → Pune,14:41,00:39,10h 58m,2 stops,No info,7842
+Vistara,04/10/2024,Bangalore,Pune,Kolkata → Jaipur,18:16,03:10,9h 54m,1 stop,Business class,2549
+GoAir,17/01/2024,Kolkata,Pune,Delhi → Cochin,08:31,17:03,9h 32m,non-stop,Business class,2273
+IndiGo,28/04/2024,Bangalore,Hyderabad,Delhi → Pune,18:42,02:37,8h 55m,2 stops,Red-eye flight,12707
+GoAir,24/04/2024,Delhi,Pune,Mumbai → Cochin,09:40,19:50,10h 10m,non-stop,Business class,12839
+GoAir,09/03/2024,Mumbai,Goa,Delhi → Goa,23:02,08:37,9h 35m,1 stop,No info,4291
+GoAir,27/08/2024,Bangalore,Pune,Kolkata → Hyderabad,01:40,02:17,1h 37m,non-stop,No info,10887
+Air India,12/04/2024,Delhi,Hyderabad,Bangalore → Jaipur,09:28,18:53,9h 25m,2 stops,No info,13211
+IndiGo,07/01/2024,Delhi,Goa,Kolkata → Pune,05:06,14:54,9h 48m,non-stop,Business class,11617
+GoAir,28/08/2024,Delhi,Cochin,Delhi → Jaipur,18:57,19:00,1h 3m,3 stops,Red-eye flight,3271
+GoAir,11/09/2024,Mumbai,Hyderabad,Kolkata → Hyderabad,04:53,05:06,1h 13m,3 stops,Red-eye flight,6972
+SpiceJet,11/06/2024,Mumbai,Pune,Chennai → Hyderabad,13:36,18:02,5h 26m,non-stop,In-flight meal included,11786
+Vistara,10/03/2024,Mumbai,Hyderabad,Chennai → Jaipur,04:23,16:54,12h 31m,2 stops,No info,8692
+Vistara,04/06/2024,Delhi,Jaipur,Kolkata → Jaipur,18:34,23:13,5h 39m,2 stops,In-flight meal included,4924
+SpiceJet,15/09/2024,Mumbai,Jaipur,Delhi → Cochin,06:02,14:01,8h 59m,1 stop,Change airports,5036
+IndiGo,11/11/2024,Delhi,Jaipur,Kolkata → Hyderabad,17:22,02:09,9h 47m,2 stops,Red-eye flight,4031
+SpiceJet,26/02/2024,Chennai,Cochin,Delhi → Jaipur,06:14,08:25,2h 11m,2 stops,Red-eye flight,6494
+IndiGo,05/07/2024,Chennai,Hyderabad,Kolkata → Pune,13:29,21:39,8h 10m,non-stop,Red-eye flight,10122
+GoAir,24/12/2024,Delhi,Hyderabad,Delhi → Pune,14:03,21:49,7h 46m,2 stops,No info,4750
+SpiceJet,26/08/2024,Delhi,Hyderabad,Bangalore → Hyderabad,03:21,11:37,8h 16m,2 stops,Business class,5222
+IndiGo,17/10/2024,Delhi,Cochin,Mumbai → Goa,18:22,05:35,11h 13m,non-stop,Red-eye flight,10375
+Vistara,02/09/2024,Chennai,Cochin,Kolkata → Pune,19:41,03:45,8h 4m,1 stop,Change airports,4306
+SpiceJet,11/03/2024,Mumbai,Jaipur,Delhi → Pune,19:09,20:20,1h 11m,3 stops,No info,9228
+Vistara,16/04/2024,Bangalore,Cochin,Delhi → Jaipur,06:40,08:37,2h 57m,non-stop,No info,13184
+Vistara,08/02/2024,Delhi,Hyderabad,Chennai → Jaipur,08:08,11:05,3h 57m,1 stop,Red-eye flight,8185
+Air India,27/11/2024,Chennai,Cochin,Chennai → Pune,18:17,23:28,5h 11m,1 stop,Change airports,13699
+GoAir,10/04/2024,Delhi,Jaipur,Kolkata → Pune,09:13,11:21,2h 8m,2 stops,Change airports,8705
+Air India,14/08/2024,Delhi,Cochin,Mumbai → Jaipur,04:16,11:33,7h 17m,1 stop,Business class,11495
+SpiceJet,16/04/2024,Delhi,Goa,Delhi → Hyderabad,06:39,17:59,11h 20m,1 stop,No info,14337
+SpiceJet,05/09/2024,Mumbai,Pune,Chennai → Hyderabad,19:41,22:01,3h 20m,non-stop,Red-eye flight,11399
+SpiceJet,19/09/2024,Mumbai,Hyderabad,Chennai → Cochin,09:02,14:10,5h 8m,1 stop,No info,2514
+SpiceJet,01/11/2024,Kolkata,Jaipur,Bangalore → Hyderabad,16:54,20:54,4h 0m,non-stop,Business class,8848
+IndiGo,06/05/2024,Bangalore,Cochin,Delhi → Goa,17:45,20:00,3h 15m,non-stop,Business class,3003
+GoAir,24/10/2024,Kolkata,Jaipur,Kolkata → Pune,08:58,18:03,10h 5m,non-stop,Business class,5911
+GoAir,27/06/2024,Chennai,Jaipur,Chennai → Goa,13:17,22:35,9h 18m,3 stops,Business class,5134
+SpiceJet,27/02/2024,Bangalore,Goa,Mumbai → Jaipur,07:28,12:43,5h 15m,1 stop,Red-eye flight,11583
+Vistara,15/03/2024,Chennai,Goa,Bangalore → Pune,03:24,07:14,4h 50m,3 stops,Red-eye flight,9540
+Vistara,17/03/2024,Bangalore,Cochin,Mumbai → Jaipur,05:30,16:49,11h 19m,non-stop,No info,11553
+Vistara,14/12/2024,Kolkata,Jaipur,Delhi → Pune,00:56,04:41,4h 45m,3 stops,No info,14042
+Vistara,24/03/2024,Chennai,Jaipur,Kolkata → Pune,11:55,20:45,9h 50m,3 stops,Red-eye flight,12105
+Air India,06/11/2024,Chennai,Goa,Mumbai → Jaipur,14:06,22:25,8h 19m,3 stops,In-flight meal included,9139
+Air India,23/03/2024,Mumbai,Goa,Bangalore → Cochin,06:18,09:06,3h 48m,1 stop,Business class,10788
+GoAir,28/02/2024,Chennai,Hyderabad,Bangalore → Hyderabad,05:28,10:33,5h 5m,1 stop,In-flight meal included,9395
+Air India,12/01/2024,Kolkata,Pune,Chennai → Cochin,18:08,06:40,12h 32m,non-stop,Business class,2196
+GoAir,04/05/2024,Kolkata,Goa,Bangalore → Jaipur,10:23,11:55,1h 32m,3 stops,Change airports,11937
+GoAir,25/06/2024,Bangalore,Hyderabad,Bangalore → Jaipur,23:46,08:01,9h 15m,1 stop,No info,11282
+IndiGo,24/12/2024,Mumbai,Jaipur,Mumbai → Jaipur,05:35,15:02,10h 27m,1 stop,Business class,5764
+IndiGo,05/08/2024,Delhi,Jaipur,Delhi → Cochin,17:22,01:07,8h 45m,non-stop,In-flight meal included,7886
+IndiGo,25/06/2024,Bangalore,Jaipur,Bangalore → Goa,11:15,16:06,5h 51m,1 stop,In-flight meal included,6431
+SpiceJet,15/03/2024,Chennai,Goa,Mumbai → Pune,00:15,07:32,7h 17m,1 stop,Business class,11948
+Air India,20/07/2024,Mumbai,Hyderabad,Delhi → Pune,20:40,04:45,8h 5m,3 stops,Change airports,10701
+GoAir,03/02/2024,Chennai,Pune,Delhi → Pune,02:28,05:12,3h 44m,non-stop,Business class,5851
+Air India,24/11/2024,Delhi,Jaipur,Kolkata → Cochin,05:10,17:13,12h 3m,non-stop,Change airports,8275
+IndiGo,19/02/2024,Mumbai,Hyderabad,Delhi → Jaipur,16:37,19:30,3h 53m,non-stop,Business class,3883
+SpiceJet,19/05/2024,Delhi,Goa,Delhi → Cochin,17:47,00:21,7h 34m,2 stops,Change airports,10067
+SpiceJet,25/03/2024,Chennai,Pune,Delhi → Jaipur,16:27,04:49,12h 22m,3 stops,In-flight meal included,11660
+IndiGo,19/11/2024,Chennai,Pune,Kolkata → Hyderabad,20:37,07:05,11h 28m,1 stop,Business class,9089
+Vistara,08/04/2024,Kolkata,Hyderabad,Chennai → Hyderabad,16:46,19:32,3h 46m,3 stops,Red-eye flight,14954
+IndiGo,28/10/2024,Mumbai,Jaipur,Bangalore → Goa,05:40,16:39,11h 59m,non-stop,In-flight meal included,5653
+Air India,08/09/2024,Bangalore,Pune,Chennai → Jaipur,02:30,10:25,8h 55m,2 stops,Business class,6234
+Vistara,04/02/2024,Chennai,Hyderabad,Chennai → Cochin,00:23,05:37,5h 14m,non-stop,No info,4607
+IndiGo,14/11/2024,Chennai,Cochin,Chennai → Pune,23:55,09:11,10h 16m,non-stop,In-flight meal included,10871
+GoAir,07/01/2024,Chennai,Cochin,Chennai → Cochin,08:23,15:29,7h 6m,1 stop,Red-eye flight,4189
+IndiGo,11/10/2024,Kolkata,Cochin,Kolkata → Pune,16:52,17:51,1h 59m,1 stop,No info,6141
+IndiGo,01/07/2024,Kolkata,Goa,Delhi → Jaipur,18:18,06:11,12h 53m,2 stops,Change airports,6692
+Vistara,18/08/2024,Kolkata,Pune,Delhi → Goa,19:45,22:46,3h 1m,2 stops,Business class,9347
+SpiceJet,22/02/2024,Mumbai,Jaipur,Kolkata → Hyderabad,17:19,04:12,11h 53m,3 stops,Change airports,10902
+GoAir,28/04/2024,Kolkata,Goa,Delhi → Pune,02:33,10:18,8h 45m,non-stop,Business class,11425
+Air India,15/05/2024,Bangalore,Hyderabad,Chennai → Jaipur,09:37,16:17,7h 40m,3 stops,Change airports,6350
+Air India,02/08/2024,Kolkata,Cochin,Kolkata → Pune,14:40,20:36,6h 56m,1 stop,In-flight meal included,8203
+Air India,06/06/2024,Kolkata,Jaipur,Delhi → Goa,03:06,11:30,8h 24m,2 stops,Business class,2639
+SpiceJet,28/12/2024,Delhi,Jaipur,Mumbai → Cochin,21:17,23:22,2h 5m,2 stops,In-flight meal included,9623
+Vistara,26/08/2024,Bangalore,Pune,Bangalore → Hyderabad,03:03,10:04,7h 1m,2 stops,In-flight meal included,14268
+Air India,21/12/2024,Mumbai,Pune,Chennai → Jaipur,19:26,06:05,11h 39m,3 stops,Change airports,6904
+SpiceJet,11/07/2024,Bangalore,Cochin,Mumbai → Pune,16:11,22:26,6h 15m,2 stops,Red-eye flight,8105
+Vistara,22/12/2024,Kolkata,Jaipur,Bangalore → Hyderabad,23:17,07:48,8h 31m,2 stops,No info,12442
+Air India,08/10/2024,Delhi,Cochin,Kolkata → Hyderabad,17:02,18:32,1h 30m,non-stop,In-flight meal included,14440
+GoAir,28/02/2024,Bangalore,Pune,Delhi → Pune,23:44,07:08,8h 24m,3 stops,Change airports,14627
+IndiGo,20/05/2024,Kolkata,Jaipur,Chennai → Goa,02:29,10:39,8h 10m,3 stops,Change airports,3516
+Air India,13/08/2024,Chennai,Goa,Chennai → Pune,01:48,08:15,7h 27m,1 stop,Red-eye flight,10282
+IndiGo,13/04/2024,Kolkata,Pune,Kolkata → Goa,08:07,19:00,11h 53m,3 stops,No info,10615
+IndiGo,14/05/2024,Bangalore,Pune,Chennai → Jaipur,18:51,20:32,2h 41m,2 stops,Change airports,6280
+IndiGo,09/04/2024,Chennai,Cochin,Kolkata → Cochin,12:15,15:49,3h 34m,non-stop,Red-eye flight,7096
+Air India,01/10/2024,Kolkata,Goa,Chennai → Jaipur,09:00,21:53,12h 53m,3 stops,Change airports,3296
+Vistara,15/03/2024,Delhi,Goa,Mumbai → Cochin,03:49,08:12,5h 23m,3 stops,Red-eye flight,14221
+SpiceJet,14/12/2024,Kolkata,Pune,Kolkata → Pune,08:09,11:53,3h 44m,2 stops,No info,13897
+IndiGo,18/07/2024,Mumbai,Goa,Bangalore → Pune,02:21,11:14,9h 53m,3 stops,Red-eye flight,13101
+SpiceJet,25/12/2024,Mumbai,Pune,Kolkata → Pune,22:55,07:42,9h 47m,non-stop,No info,2788
+IndiGo,07/03/2024,Bangalore,Hyderabad,Chennai → Goa,05:47,17:20,12h 33m,non-stop,Business class,10344
+IndiGo,01/12/2024,Bangalore,Cochin,Kolkata → Cochin,07:28,13:51,6h 23m,3 stops,Business class,12269
+SpiceJet,18/10/2024,Delhi,Goa,Delhi → Hyderabad,09:27,14:58,5h 31m,1 stop,Change airports,4709
+GoAir,28/04/2024,Delhi,Jaipur,Delhi → Hyderabad,15:55,03:51,12h 56m,3 stops,No info,6962
+IndiGo,10/09/2024,Bangalore,Cochin,Bangalore → Jaipur,05:16,06:48,1h 32m,1 stop,Red-eye flight,6083
+GoAir,11/05/2024,Chennai,Pune,Kolkata → Jaipur,07:55,14:34,7h 39m,1 stop,Change airports,5257
+SpiceJet,27/05/2024,Chennai,Hyderabad,Kolkata → Goa,11:46,22:16,11h 30m,3 stops,In-flight meal included,5960
+GoAir,03/09/2024,Delhi,Pune,Bangalore → Pune,11:32,16:52,5h 20m,3 stops,Red-eye flight,7906
+Vistara,14/11/2024,Chennai,Jaipur,Delhi → Cochin,17:33,00:52,7h 19m,2 stops,No info,5642
+Air India,25/05/2024,Chennai,Hyderabad,Mumbai → Pune,03:21,15:56,12h 35m,1 stop,Red-eye flight,12751
+IndiGo,10/05/2024,Delhi,Pune,Mumbai → Hyderabad,06:47,11:16,5h 29m,1 stop,Business class,4091
+Vistara,18/11/2024,Mumbai,Jaipur,Bangalore → Jaipur,05:35,15:37,10h 2m,non-stop,Change airports,13630
+SpiceJet,18/10/2024,Kolkata,Cochin,Mumbai → Pune,11:04,15:17,4h 13m,non-stop,No info,5750
+Air India,18/04/2024,Bangalore,Pune,Kolkata → Cochin,10:03,22:01,12h 58m,1 stop,Change airports,2552
+Vistara,20/03/2024,Kolkata,Goa,Mumbai → Jaipur,00:33,04:54,4h 21m,3 stops,No info,11212
+SpiceJet,25/12/2024,Delhi,Hyderabad,Delhi → Hyderabad,22:13,08:21,10h 8m,3 stops,Red-eye flight,13547
+Air India,19/11/2024,Delhi,Hyderabad,Bangalore → Hyderabad,06:38,11:43,5h 5m,3 stops,Change airports,2917
+Air India,26/08/2024,Chennai,Jaipur,Mumbai → Goa,05:01,17:46,12h 45m,2 stops,Change airports,8547
+IndiGo,26/01/2024,Chennai,Pune,Chennai → Pune,21:26,04:33,7h 7m,1 stop,Red-eye flight,5721
+IndiGo,02/06/2024,Kolkata,Cochin,Mumbai → Hyderabad,22:45,01:19,3h 34m,2 stops,Change airports,6053
+IndiGo,06/08/2024,Delhi,Goa,Bangalore → Jaipur,13:10,23:22,10h 12m,1 stop,Red-eye flight,2050
+SpiceJet,26/03/2024,Bangalore,Pune,Chennai → Pune,12:01,19:07,7h 6m,2 stops,Business class,7819
+IndiGo,05/04/2024,Mumbai,Cochin,Chennai → Hyderabad,19:58,04:18,9h 20m,1 stop,Red-eye flight,12575
+SpiceJet,15/11/2024,Kolkata,Goa,Kolkata → Pune,06:00,16:07,10h 7m,3 stops,No info,9350
+IndiGo,05/11/2024,Kolkata,Cochin,Kolkata → Goa,10:54,17:45,7h 51m,1 stop,No info,6547
+Air India,18/01/2024,Delhi,Goa,Chennai → Pune,09:55,14:28,5h 33m,non-stop,No info,3008
+Air India,12/05/2024,Bangalore,Jaipur,Mumbai → Pune,06:41,08:58,2h 17m,3 stops,Business class,2572
+SpiceJet,22/10/2024,Chennai,Jaipur,Kolkata → Jaipur,00:27,07:13,7h 46m,2 stops,Red-eye flight,6280
+Vistara,24/07/2024,Delhi,Jaipur,Chennai → Jaipur,13:27,18:52,5h 25m,1 stop,Change airports,2098
+Vistara,21/04/2024,Bangalore,Pune,Kolkata → Pune,23:40,05:27,6h 47m,non-stop,No info,5187
+GoAir,15/02/2024,Kolkata,Jaipur,Mumbai → Jaipur,14:12,18:00,4h 48m,1 stop,Business class,8125
+GoAir,28/07/2024,Kolkata,Goa,Mumbai → Jaipur,17:54,05:21,12h 27m,2 stops,No info,5691
+GoAir,01/10/2024,Mumbai,Hyderabad,Delhi → Jaipur,22:12,00:44,2h 32m,3 stops,Business class,2063
+Air India,13/12/2024,Chennai,Hyderabad,Mumbai → Hyderabad,06:51,17:25,11h 34m,2 stops,In-flight meal included,4417
+IndiGo,01/03/2024,Mumbai,Hyderabad,Kolkata → Cochin,18:15,23:00,5h 45m,non-stop,In-flight meal included,14488
+IndiGo,14/01/2024,Bangalore,Pune,Chennai → Hyderabad,04:20,08:46,4h 26m,1 stop,No info,6405
+GoAir,07/06/2024,Mumbai,Cochin,Delhi → Goa,02:08,06:07,4h 59m,3 stops,No info,2380
+Vistara,03/03/2024,Chennai,Goa,Bangalore → Pune,19:51,22:59,3h 8m,non-stop,No info,9136
+Vistara,13/02/2024,Kolkata,Cochin,Chennai → Cochin,05:41,06:31,1h 50m,2 stops,No info,2892
+SpiceJet,19/10/2024,Delhi,Cochin,Bangalore → Pune,21:23,01:00,4h 37m,2 stops,In-flight meal included,12635
+Air India,19/07/2024,Bangalore,Jaipur,Bangalore → Pune,16:09,22:31,6h 22m,non-stop,Business class,9926
+GoAir,24/02/2024,Kolkata,Jaipur,Delhi → Cochin,23:30,07:28,8h 58m,1 stop,In-flight meal included,9514
+GoAir,17/11/2024,Delhi,Goa,Chennai → Jaipur,03:55,07:22,4h 27m,non-stop,In-flight meal included,11525
+IndiGo,24/08/2024,Bangalore,Jaipur,Bangalore → Goa,00:35,07:09,7h 34m,1 stop,Change airports,11522
+IndiGo,14/05/2024,Kolkata,Cochin,Delhi → Cochin,10:06,16:25,6h 19m,3 stops,No info,3439
+Air India,16/10/2024,Chennai,Hyderabad,Mumbai → Pune,20:24,06:01,10h 37m,1 stop,In-flight meal included,6603
+Vistara,19/08/2024,Bangalore,Hyderabad,Delhi → Jaipur,17:24,03:26,10h 2m,3 stops,Red-eye flight,10161
+Vistara,15/12/2024,Mumbai,Cochin,Chennai → Goa,20:41,22:18,2h 37m,1 stop,Business class,13872
+SpiceJet,19/04/2024,Chennai,Hyderabad,Kolkata → Hyderabad,11:43,19:52,8h 9m,1 stop,Change airports,7826
+Vistara,23/12/2024,Delhi,Pune,Bangalore → Goa,21:47,09:26,12h 39m,non-stop,No info,12952
+GoAir,23/12/2024,Bangalore,Pune,Mumbai → Goa,18:03,04:37,10h 34m,non-stop,Change airports,7851
+Vistara,25/10/2024,Kolkata,Jaipur,Bangalore → Jaipur,07:42,19:15,12h 33m,non-stop,Red-eye flight,8369
+Vistara,07/05/2024,Bangalore,Goa,Mumbai → Goa,18:28,00:26,6h 58m,non-stop,In-flight meal included,5807
+Vistara,21/06/2024,Kolkata,Pune,Chennai → Pune,07:26,09:19,2h 53m,1 stop,Red-eye flight,11235
+Air India,09/02/2024,Bangalore,Cochin,Bangalore → Goa,20:55,01:41,5h 46m,2 stops,Change airports,10303
+IndiGo,26/10/2024,Delhi,Cochin,Chennai → Goa,03:03,07:12,4h 9m,1 stop,No info,4699
+Air India,09/08/2024,Bangalore,Jaipur,Bangalore → Hyderabad,19:18,00:56,5h 38m,non-stop,Change airports,9066
+SpiceJet,06/07/2024,Kolkata,Cochin,Delhi → Cochin,05:42,06:38,1h 56m,2 stops,Business class,2152
+SpiceJet,02/12/2024,Chennai,Pune,Delhi → Goa,04:46,15:30,11h 44m,non-stop,No info,5796
+IndiGo,02/01/2024,Bangalore,Pune,Kolkata → Goa,04:56,09:18,5h 22m,non-stop,No info,7661
+SpiceJet,27/07/2024,Chennai,Goa,Chennai → Jaipur,13:10,23:40,10h 30m,1 stop,Business class,11266
+IndiGo,01/06/2024,Kolkata,Hyderabad,Mumbai → Goa,06:45,15:00,9h 15m,3 stops,No info,11874
+Air India,17/01/2024,Mumbai,Cochin,Bangalore → Goa,17:30,02:58,9h 28m,3 stops,Change airports,13824
+Vistara,21/06/2024,Mumbai,Goa,Bangalore → Goa,23:14,04:03,5h 49m,3 stops,Change airports,3444
+Air India,16/01/2024,Kolkata,Pune,Bangalore → Cochin,17:59,01:23,8h 24m,3 stops,No info,10588
+Vistara,19/01/2024,Delhi,Goa,Kolkata → Goa,12:31,20:42,8h 11m,non-stop,In-flight meal included,9501
+Air India,09/04/2024,Bangalore,Pune,Mumbai → Jaipur,23:53,02:26,3h 33m,non-stop,In-flight meal included,8460
+GoAir,09/03/2024,Delhi,Hyderabad,Mumbai → Goa,23:46,04:58,5h 12m,3 stops,Business class,12344
+Vistara,06/04/2024,Delhi,Cochin,Chennai → Cochin,16:26,18:52,2h 26m,2 stops,In-flight meal included,4117
+IndiGo,27/05/2024,Delhi,Cochin,Delhi → Goa,22:15,07:19,9h 4m,non-stop,In-flight meal included,2090
+IndiGo,16/05/2024,Chennai,Pune,Chennai → Hyderabad,20:45,08:00,12h 15m,2 stops,Change airports,13572
+GoAir,22/02/2024,Bangalore,Hyderabad,Kolkata → Jaipur,09:35,19:40,10h 5m,3 stops,No info,10994
+Vistara,09/03/2024,Delhi,Cochin,Bangalore → Pune,20:50,06:50,10h 0m,non-stop,Red-eye flight,6417
+Air India,24/09/2024,Chennai,Goa,Kolkata → Pune,16:50,23:01,7h 11m,non-stop,In-flight meal included,8960
+SpiceJet,18/08/2024,Kolkata,Hyderabad,Kolkata → Pune,13:02,20:24,7h 22m,2 stops,In-flight meal included,11910
+SpiceJet,26/08/2024,Delhi,Pune,Bangalore → Hyderabad,06:36,11:28,5h 52m,non-stop,No info,8888
+IndiGo,14/11/2024,Mumbai,Goa,Mumbai → Cochin,13:06,00:32,11h 26m,2 stops,Change airports,10440
+IndiGo,11/09/2024,Chennai,Cochin,Chennai → Jaipur,20:47,02:37,6h 50m,3 stops,In-flight meal included,7812
+GoAir,27/03/2024,Bangalore,Jaipur,Chennai → Cochin,06:25,09:56,3h 31m,non-stop,Change airports,4627
+GoAir,09/06/2024,Chennai,Pune,Mumbai → Hyderabad,06:23,14:17,8h 54m,3 stops,Red-eye flight,5116
+SpiceJet,15/03/2024,Chennai,Pune,Chennai → Goa,10:04,15:26,5h 22m,2 stops,Business class,4623
+GoAir,11/06/2024,Chennai,Cochin,Mumbai → Goa,04:49,05:21,1h 32m,1 stop,No info,9135
+Air India,20/06/2024,Kolkata,Pune,Delhi → Goa,17:35,03:57,10h 22m,2 stops,Red-eye flight,9695
+GoAir,18/10/2024,Kolkata,Cochin,Delhi → Hyderabad,04:10,05:17,1h 7m,non-stop,No info,7954
+IndiGo,02/07/2024,Delhi,Pune,Chennai → Cochin,05:36,11:59,6h 23m,3 stops,Business class,13837
+Air India,08/01/2024,Mumbai,Cochin,Delhi → Jaipur,22:27,06:47,8h 20m,3 stops,Red-eye flight,2061
+Vistara,06/11/2024,Chennai,Goa,Delhi → Pune,17:53,18:55,1h 2m,non-stop,Change airports,14287
+IndiGo,15/10/2024,Bangalore,Jaipur,Delhi → Jaipur,08:55,12:40,4h 45m,1 stop,Business class,12859
+SpiceJet,11/07/2024,Bangalore,Cochin,Mumbai → Pune,06:18,15:11,9h 53m,2 stops,In-flight meal included,10036
+IndiGo,05/11/2024,Chennai,Jaipur,Bangalore → Goa,23:02,10:37,11h 35m,3 stops,In-flight meal included,13055
+GoAir,27/10/2024,Mumbai,Goa,Mumbai → Pune,00:06,11:28,11h 22m,2 stops,Red-eye flight,9828
+IndiGo,09/06/2024,Kolkata,Hyderabad,Kolkata → Jaipur,15:54,18:55,3h 1m,non-stop,Red-eye flight,2761
+SpiceJet,20/02/2024,Bangalore,Cochin,Delhi → Goa,00:59,03:00,3h 1m,1 stop,No info,9773
+Vistara,07/10/2024,Kolkata,Pune,Bangalore → Pune,00:47,10:08,10h 21m,3 stops,Business class,3584
+Vistara,25/09/2024,Chennai,Hyderabad,Bangalore → Cochin,12:38,00:29,12h 51m,1 stop,Business class,6202
+Air India,03/08/2024,Mumbai,Goa,Kolkata → Jaipur,19:27,22:58,3h 31m,non-stop,Business class,3736
+GoAir,04/03/2024,Bangalore,Goa,Delhi → Pune,12:04,16:52,4h 48m,non-stop,Red-eye flight,8457
+Air India,25/02/2024,Kolkata,Hyderabad,Chennai → Pune,00:17,04:40,4h 23m,non-stop,In-flight meal included,4027
+GoAir,25/10/2024,Kolkata,Goa,Mumbai → Goa,01:49,11:22,10h 33m,non-stop,In-flight meal included,11476
+IndiGo,07/12/2024,Chennai,Pune,Bangalore → Goa,23:48,02:06,3h 18m,3 stops,Red-eye flight,10973
+Air India,07/01/2024,Kolkata,Jaipur,Kolkata → Pune,23:18,10:10,11h 52m,non-stop,No info,2969
+GoAir,03/01/2024,Bangalore,Hyderabad,Bangalore → Goa,18:58,03:41,9h 43m,3 stops,No info,3909
+IndiGo,02/11/2024,Kolkata,Hyderabad,Chennai → Jaipur,05:39,06:16,1h 37m,2 stops,In-flight meal included,10773
+Vistara,19/03/2024,Kolkata,Jaipur,Bangalore → Hyderabad,14:34,15:07,1h 33m,2 stops,Change airports,3881
+SpiceJet,06/12/2024,Chennai,Cochin,Bangalore → Hyderabad,04:42,05:45,1h 3m,3 stops,Red-eye flight,13829
+IndiGo,22/09/2024,Chennai,Goa,Kolkata → Jaipur,10:37,13:52,3h 15m,non-stop,Change airports,8313
+IndiGo,08/04/2024,Kolkata,Pune,Bangalore → Cochin,08:30,11:27,3h 57m,1 stop,In-flight meal included,9822
